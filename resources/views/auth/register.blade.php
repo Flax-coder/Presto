@@ -1,4 +1,4 @@
-<x-layout>
+<x-layout title="Registrati">
 
 <div class="container mt-5">
     <div class="row">
@@ -11,7 +11,7 @@
             @endforeach
         </ul>
     </div>
-@endif
+    @endif
         <div class="col-lg-4">
             <form method="POST" action="{{route('register')}}">
                 @csrf

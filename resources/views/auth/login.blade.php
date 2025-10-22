@@ -1,4 +1,4 @@
-<x-layout>
+<x-layout title="Accedi">
 
 <div class="container mt-5">
     <div class="row">
@@ -34,3 +34,5 @@
 </div>
 
 </x-layout>    
+
+

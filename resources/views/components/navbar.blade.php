@@ -1,5 +1,5 @@
 <div>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <nav class="navbar navbar-expand-lg">
         <div class="container-fluid">
             <a class="navbar-brand" href="#">
                 <div class="image-container">
@@ -12,45 +12,46 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav w-100">
                     <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="#">Presto.it</a>
+                    <a class="nav-link active fw-bolder text-white" aria-current="page" href="#">Presto.it</a>
                     </li>
                     @auth
-                        <li class="nav-item">
-                            <a class="nav-link" href="#">Articoli</a>
+                      <li class="nav-item">
+                            <a class="nav-link fw-bolder text-white" href="#">Articoli</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#">Contatti</a>
+                            <a class="nav-link fw-bolder text-white" href="#">Contatti</a>
                         </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#">Lavora con noi</a>
+                        <li class="nav-item fw-bolder">
+                            <a class="nav-link fw-bolder text-white text-nowrap" href="#">Lavora con noi</a>
                         </li>
-                    
-                        <li class="nav-item dropdown justify-content-end">
-                            <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Ciao, {{ Auth::user()->name }}!
-                            </a>
-                            
-                            <form action="/logout" method="POST">
-                            @csrf
-                            <button class="dropdown-item">Esci</button>
-                            </form>                   
-                            
-                        </li>                                           
-                    @else                        
-                        <li class="nav-item dropdown d-flex justify-content-end w-100">
-                            <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Ciao nuovo utente!
-                            </a>
-                                
-                            <ul class="dropdown-menu">
-                                <li><a href="{{ route('login') }}" class="dropdown-item">Accedi</a></li>
-                                    <hr class="dropdown-divider">
-                                <li><a href="{{ route('register') }} " class="dropdown-item">Registrati</a></li>
-                            </ul>
-                        </li>                                                
-                    @endauth
+                    <li class="nav-item dropdown d-flex justify-content-end w-100">
+                    <a class="nav-link dropdown-toggle fw-bolder text-white" href="#"
+                    role="button" data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                        Benvenuto, {{ Auth::user()->name }}!
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end">
+                        <li>
+                           <form action="/logout" method="POST">
+                           @csrf
+                           <button class="dropdown-item">Esci</button>
+                           </form>
+                        </li>
+                    </ul>
+                </li>
+                 @else
+                <li class="nav-item dropdown d-flex justify-content-end w-100">
+                <a class="nav-link fw-bolder text-danger" href="{{ route('login') }}">Accedi</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link fw-bolder text-danger" href="{{ route('register') }}">Registrati</a>
+                </li>
+                @endauth
                 </ul>
             </div>
         </div>   
     </nav>
 </div>
+
+
+
