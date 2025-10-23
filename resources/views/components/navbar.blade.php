@@ -15,8 +15,11 @@
                     <a class="nav-link active fw-bolder text-white" aria-current="page" href="#">Presto.it</a>
                     </li>
                     @auth
-                      <li class="nav-item">
+                        <li class="nav-item">
                             <a class="nav-link fw-bolder text-white" href="#">Articoli</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-bolder text-white" href="#">Categorie</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link fw-bolder text-white" href="#">Contatti</a>
@@ -31,6 +34,7 @@
                         Benvenuto, {{ Auth::user()->name }}!
                     </a>
                     <ul class="dropdown-menu dropdown-menu-end">
+                        <li><a class="dropdown-item" href="{{ route('create.article') }}">Crea Articolo</a></li>
                         <li>
                            <form action="/logout" method="POST">
                            @csrf

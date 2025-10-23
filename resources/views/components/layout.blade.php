@@ -11,7 +11,8 @@
     <x-navbar/>
     
      {{ $slot }}
-    
+    <br>
+    <br>
     <x-footer/>
  
     

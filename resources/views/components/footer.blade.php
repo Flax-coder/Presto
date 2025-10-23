@@ -1,13 +1,13 @@
-<div class="fixed-bottom footer">
-<footer> 
-    <ul class="nav justify-content-center border-bottom pb-3 mb-3"> 
+<div class="fixed-bottom footer mt-5">
+    <footer> 
+        <ul class="nav justify-content-center border-bottom pb-3 mb-3"> 
 
-        <li class="nav-item"><a href="#" class="nav-link px-2 text-white">Home<a></li> 
-        <li class="nav-item"><a href="#" class="nav-link px-2 text-white">Features</a></li> 
-        <li class="nav-item"><a href="#" class="nav-link px-2 text-white">Pricing</a></li> 
-        <li class="nav-item"><a href="#" class="nav-link px-2 text-white">FAQs</a></li> 
-        <li class="nav-item"><a href="#" class="nav-link px-2 text-white">About</a></li> </ul>
+            <li class="nav-item"><a href="#" class="nav-link px-2 text-white">Home<a></li> 
+            <li class="nav-item"><a href="#" class="nav-link px-2 text-white">Features</a></li> 
+            <li class="nav-item"><a href="#" class="nav-link px-2 text-white">Pricing</a></li> 
+            <li class="nav-item"><a href="#" class="nav-link px-2 text-white">FAQs</a></li> 
+            <li class="nav-item"><a href="#" class="nav-link px-2 text-white">About</a></li> </ul>
 
-        <p class="text-center text-white">© 2025 Company, Inc</p> 
-</footer>
+            <p class="text-center text-white">© 2025 Company, Inc</p> 
+    </footer>
 </div>
