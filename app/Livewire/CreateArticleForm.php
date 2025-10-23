@@ -2,6 +2,7 @@
 
 namespace App\Livewire;
 
+
 use App\Models\Article;
 use Illuminate\Support\Facades\Auth;
 use Livewire\Attributes\Validate;
@@ -20,21 +21,24 @@ class CreateArticleForm extends Component
     public $article;
 
     public function save() {
+        // dd($this->all());
         $this->validate();
         $this->article = Article::create([
             'title' => $this->title,
             'description' => $this->description,
             'price' => $this->price,
-            'category' => $this->category,
+            'category_id' => $this->category,
             'user_id' => Auth::id()
         ]);
+
+        $this->reset();
+
+        session()->flash('success', 'Articolo creato correttamente');
+
+        return redirect()->back();
     }
 
-    public function store() {
-        $this->validate();
-        $this->reset();
-        session()->flash('success', 'Articolo creato correttamente');
-    }
+   
 
     public function render()
     {

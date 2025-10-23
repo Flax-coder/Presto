@@ -1,9 +1,11 @@
-<div class="card" style="width: 18rem;">
-  <img src="..." class="card-img-top" alt="...">
+<div class="card mx-auto card-w shadow text-center mb-3">
+  <img src="https://picsum.photos/200" class="card-img-top" alt="Immagine dell'articolo {{$article->title}}">
   <div class="card-body">
-    <h5 class="card-title">{{ $title }}</h5>
-    <p class="card-text">{{ $description }}</p>
-    <p>{{ $price }}</p>
-    <a href="#" class="btn btn-primary">Scopri di più</a>
-  </div>
+    <h4 class="card-title">{{ $article->title }}</h4>
+    <h5 class="card-subtitle text-body-secondary">{{ $article->price }}</h5>
+    <div class="d-flex justify-content-evenly align-items-center mt-5">
+      <a class="btn btn-primary" href="{{ route('article.show', compact('article')) }}">Dettaglio</a>
+      <a class="btn btn-outline-info" href="">Categoria</a>
+    </div>
+    </div>
 </div>

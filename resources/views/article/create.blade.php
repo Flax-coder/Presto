@@ -5,7 +5,7 @@
                 <h1>Pubblica qui il tuo articolo:</h1>
             </div>
         </div>
-        <div class="row justify-content-center align-items-center height-custom mb-5">
+        <div class="row justify-content-center align-items-center mb-5">
             <div class="col-12 col-md-6">
                 <livewire:create-article-form/>
             </div>
