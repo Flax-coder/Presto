@@ -14,7 +14,6 @@
     border-radius: 150px;
 }
 
-
 .h1-home {
     color: blue;
     
@@ -31,5 +30,19 @@
 .footer{
 
     background-color: rgb(0, 37, 158);
+    height: 60px;
 
+}
+
+.logo-footer {
+    object-fit: cover;
+    max-width: 80px;
+    max-height: 80px;
+    border-radius: 150px;
+}
+
+.bi {
+    width: 50px;
+    height: 50px;
+    color: white;
 }

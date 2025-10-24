@@ -12,45 +12,55 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav w-100">
                     <li class="nav-item">
-                    <a class="nav-link active fw-bolder text-white" aria-current="page" href="#">Presto.it</a>
+                    <a class="nav-link active fw-bolder text-white" aria-current="page" href="{{ route('homepage') }}">Presto.it</a>
                     </li>
                     @auth
-                        <li class="nav-item">
-                            <a class="nav-link fw-bolder text-white" href="{{route('article.index')}}">Articoli</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link fw-bolder text-white" href="#">Categorie</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link fw-bolder text-white" href="#">Contatti</a>
-                        </li>
-                        <li class="nav-item fw-bolder">
-                            <a class="nav-link fw-bolder text-white text-nowrap" href="#">Lavora con noi</a>
-                        </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bolder text-white" href="{{route('article.index')}}">Articoli</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bolder text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Categorie</a>
+                        <ul class="dropdown-menu">
+                            @foreach ($categories as $category)
+                                <li>
+                                    <a href="{{ route('byCategory', ['category' => $category]) }}" class="dropdown-item text-capitalize">{{ $category->name }}</a>
+                                </li>
+                                @if (!$loop->last)
+                                    <hr class="dropdown-divider">
+                                @endif
+                            @endforeach
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bolder text-white" href="#">Contatti</a>
+                    </li>
+                    <li class="nav-item fw-bolder">
+                        <a class="nav-link fw-bolder text-white text-nowrap" href="#">Lavora con noi</a>
+                    </li>
                     <li class="nav-item dropdown d-flex justify-content-end w-100">
-                    <a class="nav-link dropdown-toggle fw-bolder text-white" href="#"
-                    role="button" data-bs-toggle="dropdown"
-                    aria-expanded="false">
-                        Benvenuto, {{ Auth::user()->name }}!
-                    </a>
-                    <ul class="dropdown-menu dropdown-menu-end">
-                        <li><a class="dropdown-item" href="{{ route('article.create') }}">Crea Articolo</a></li>
-                        <li>
-                           <form action="/logout" method="POST">
-                           @csrf
-                           <button class="dropdown-item">Esci</button>
-                           </form>
-                        </li>
-                    </ul>
-                </li>
-                 @else
-                <li class="nav-item dropdown d-flex justify-content-end w-100">
-                <a class="nav-link fw-bolder text-danger" href="{{ route('login') }}">Accedi</a>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link fw-bolder text-danger" href="{{ route('register') }}">Registrati</a>
-                </li>
-                @endauth
+                        <a class="nav-link dropdown-toggle fw-bolder text-white" href="#"
+                        role="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                            Benvenuto, {{ Auth::user()->name }}!
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="{{ route('article.create') }}">Crea Articolo</a></li>
+                            <li>
+                            <form action="/logout" method="POST">
+                            @csrf
+                            <button class="dropdown-item">Esci</button>
+                            </form>
+                            </li>
+                        </ul>
+                    </li>
+                    @else
+                    <li class="nav-item dropdown d-flex justify-content-end w-100">
+                        <a class="nav-link fw-bolder text-danger" href="{{ route('login') }}">Accedi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bolder text-danger" href="{{ route('register') }}">Registrati</a>
+                    </li>
+                    @endauth
                 </ul>
             </div>
         </div>   
