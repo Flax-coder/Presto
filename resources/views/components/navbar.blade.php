@@ -1,9 +1,11 @@
 <div>
     <nav class="navbar navbar-expand-lg">
-        <div class="container-fluid">
+        <div class="container-fluid p-0">
             <a class="navbar-brand" href="#">
                 <div class="image-container">
-            <a href="{{ route('homepage') }}"><img src="https://cdn.sologo.ai/temp24h/logo/1a183660-b322-428f-9534-574a45c23acd.png?x-oss-process=image/crop,x_0,y_0,w_400,h_300" alt="" class="logo"></a>
+                <a href="{{ route('homepage') }}">
+                    <img src="{{ asset('images/Logo.png') }}" class="logo" alt="">
+                </a>
                 </div>
             </a>                   
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -11,14 +13,11 @@
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav w-100">
-                    <li class="nav-item">
-                    <a class="nav-link active fw-bolder text-white" aria-current="page" href="{{ route('homepage') }}">Presto.it</a>
-                    </li>
                     @auth
                     <li class="nav-item">
                         <a class="nav-link fw-bolder text-white" href="{{route('article.index')}}">Articoli</a>
                     </li>
-                    <li class="nav-item dropdown">
+                    <li class="nav-item ms-4 dropdown">
                         <a class="nav-link dropdown-toggle fw-bolder text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Categorie</a>
                         <ul class="dropdown-menu">
                             @foreach ($categories as $category)
@@ -31,13 +30,13 @@
                             @endforeach
                         </ul>
                     </li>
-                    <li class="nav-item">
+                    <li class="nav-item ms-4">
                         <a class="nav-link fw-bolder text-white" href="#">Contatti</a>
                     </li>
-                    <li class="nav-item fw-bolder">
+                    <li class="nav-item fw-bolder ms-4">
                         <a class="nav-link fw-bolder text-white text-nowrap" href="#">Lavora con noi</a>
                     </li>
-                    <li class="nav-item dropdown d-flex justify-content-end w-100">
+                    <li class="nav-item dropdown d-flex justify-content-end w-100 me-4">
                         <a class="nav-link dropdown-toggle fw-bolder text-white" href="#"
                         role="button" data-bs-toggle="dropdown"
                         aria-expanded="false">
@@ -57,7 +56,7 @@
                     <li class="nav-item dropdown d-flex justify-content-end w-100">
                         <a class="nav-link fw-bolder text-danger" href="{{ route('login') }}">Accedi</a>
                     </li>
-                    <li class="nav-item">
+                    <li class="nav-item me-5">
                         <a class="nav-link fw-bolder text-danger" href="{{ route('register') }}">Registrati</a>
                     </li>
                     @endauth

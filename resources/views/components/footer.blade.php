@@ -1,12 +1,12 @@
 <div>
-    <footer class="d-flex flex-wrap justify-content-between align-items-center border-top fixed-bottom footer"> 
-        <div class="col-md-4 d-flex align-items-center"> 
+    <footer class="d-flex flex-wrap justify-content-beetween align-items-center border-top fixed-bottom footer w-100"> 
+        <div class="col-md-4 d-flex align-items-center ms-5"> 
             <div class="image-container">
-                <img src="https://cdn.sologo.ai/temp24h/logo/1a183660-b322-428f-9534-574a45c23acd.png?x-oss-process=image/crop,x_0,y_0,w_400,h_300" alt="logo" class="logo-footer">
+                <img src="{{ asset('images/Logo.png') }}" class="logo-footer" alt="">
             </div> 
-            <span class="ms-5 mb-3 mb-md-0 text-white">© 2025 Company, Inc</span> 
+            <span class="mb-3 mb-md-0 text-white ms-5">© 2025 Hack-artisans</span> 
         </div> 
-        <ul class="nav col-md-4 justify-content-end list-unstyled d-flex me-5"> 
+        <ul class="nav col-md-4 justify-content-end list-unstyled d-flex social-logo"> 
             <li class="ms-3">
                 <a href="#" aria-label="Instagram">
                     <i class="bi bi-instagram" style="font-size: 24px"></i>
@@ -14,7 +14,7 @@
             </li> 
             <li class="ms-3">
                 <a href="#" aria-label="Facebook">
-                    <i class="bi bi-facebook" style="font-size: 24px"></i>
+                    <i class="bi bi-facebook ms-1" style="font-size: 24px"></i>
                 </a>
             </li> 
         </ul> 

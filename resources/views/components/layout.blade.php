@@ -7,11 +7,14 @@
     <title>Presto.it</title>
     @vite(['resources/css/app.css', 'resources/js/bootstrap.js'])
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="icon" type="image/png" href="{{ asset('images/Logo.png') }}">
 </head>
 <body>
     <x-navbar/>
     
      {{ $slot }}
+    <br>
+    <br>
     <br>
     <br>
     <x-footer/>

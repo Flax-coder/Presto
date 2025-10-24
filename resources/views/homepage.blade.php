@@ -20,8 +20,7 @@
               @empty
               <div class="col-12">
                 <h3 class="text-center">Non sono stati creati articoli</h3>
-              </div>
-                  
+              </div>                  
               @endforelse
             </div>
         </div>

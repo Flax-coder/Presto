@@ -1,6 +1,10 @@
 @import 'bootstrap';
 /* @import './style.css'; */
 
+body {
+    background-color: aliceblue;
+}
+
 .image-container {
     max-width: 120px;
     max-height: 150px;
@@ -9,8 +13,8 @@
 
 .logo {
     object-fit: cover;
-    max-width: 100%;
-    max-height: 100%;
+    max-width: 170px;
+    max-height: 170px;
     border-radius: 150px;
 }
 
@@ -27,18 +31,28 @@
 
 }
 
+.navbar-nav{
+
+    margin-left: 165px;
+
+}
+
 .footer{
 
     background-color: rgb(0, 37, 158);
-    height: 60px;
+    height: 70px;
 
 }
 
 .logo-footer {
     object-fit: cover;
-    max-width: 80px;
-    max-height: 80px;
+    max-width: 120px;
+    max-height: 120px;
     border-radius: 150px;
+}
+
+.social-logo {
+    margin-left: 500px;
 }
 
 .bi {
