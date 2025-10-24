@@ -15,14 +15,9 @@
                 <span class="small text-danger">{{ $message }}</span>
             @enderror
         </div>
+      
         <div class="mb-3">
-            <label for="price" class="form-label">Prezzo:</label>
-            <input type="text" class="form-control @error('price') is-invalid @enderror" id="price" wire:model.blur="price">
-            @error('price')
-                <span class="small text-danger">{{ $message }}</span>
-            @enderror
-        </div>
-        <div class="mb-3">
+            <label for="price" class="form-label">Categoria:</label>
             <select name="" id="category" wire:model.blur="category" class="form-control @error('category') is-invalid @enderror">
                 <option label disabled>Seleziona una categoria</option>
                 @foreach ($categories as $category)
@@ -33,8 +28,15 @@
                 <span class="small text-danger">{{ $message }}</span>
             @enderror
         </div>
+         <div class="mb-3">
+            <label for="price" class="form-label">Prezzo:</label>
+            <input type="text" class="form-control @error('price') is-invalid @enderror" id="price" wire:model.blur="price">
+            @error('price')
+                <span class="small text-danger">{{ $message }}</span>
+            @enderror
+        </div>
         <div class="d-flex justify-content-center">
-            <button type="submit" class="btn btn-primary">
+            <button type="submit" class="btn fw-bolder">
                 Crea
             </button>
         </div>

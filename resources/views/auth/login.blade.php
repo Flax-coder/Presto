@@ -26,7 +26,7 @@
                 </div>
                 
                 <div class="col-12 mt-5">
-                    <button type="submit" class="btn btn-primary">Accedi</button>
+                    <button type="submit" class="btn fw-bolder">Accedi</button>
                 </div>
             </form>
         </div>

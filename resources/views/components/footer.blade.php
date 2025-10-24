@@ -8,12 +8,12 @@
         </div> 
         <ul class="nav col-md-4 justify-content-end list-unstyled d-flex social-logo"> 
             <li class="ms-3">
-                <a href="#" aria-label="Instagram">
+                <a href="https://www.instagram.com/" aria-label="Instagram">
                     <i class="bi bi-instagram" style="font-size: 24px"></i>
                 </a>
             </li> 
             <li class="ms-3">
-                <a href="#" aria-label="Facebook">
+                <a href="https://www.facebook.com/?locale=it_IT" aria-label="Facebook">
                     <i class="bi bi-facebook ms-1" style="font-size: 24px"></i>
                 </a>
             </li> 

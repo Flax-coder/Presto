@@ -60,3 +60,24 @@ body {
     height: 50px;
     color: white;
 }
+
+.regist_login{
+    color: RGB(246, 96, 63);
+}
+
+.btn{
+    background-color: RGB(0, 37, 158);
+    border: solid 2px hwb(248 94% 3%);
+    border-radius: 30px;
+    padding: 10px 20px;
+    margin-left: 15px;
+    color: white;
+}
+
+.btn:hover{
+   
+    
+    cursor: pointer;
+    transition: 0.8s;
+
+}

@@ -54,10 +54,10 @@
                     </li>
                     @else
                     <li class="nav-item dropdown d-flex justify-content-end w-100">
-                        <a class="nav-link fw-bolder text-danger" href="{{ route('login') }}">Accedi</a>
+                        <a class="nav-link fw-bolder regist_login" href="{{ route('login') }}">Accedi</a>
                     </li>
                     <li class="nav-item me-5">
-                        <a class="nav-link fw-bolder text-danger" href="{{ route('register') }}">Registrati</a>
+                        <a class="nav-link fw-bolder regist_login" href="{{ route('register') }}">Registrati</a>
                     </li>
                     @endauth
                 </ul>

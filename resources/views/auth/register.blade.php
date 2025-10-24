@@ -48,7 +48,7 @@
                 </div>
                 
                 <div class="col-12 mt-5">
-                    <button type="submit" class="btn btn-primary">Registrati</button>
+                    <button type="submit" class="btn fw-bolder">Registrati</button>
                 </div>
             </form>
         </div>
