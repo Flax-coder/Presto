@@ -3,7 +3,7 @@
         <div class="container-fluid">
             <a class="navbar-brand" href="#">
                 <div class="image-container">
-                    <img src="https://cdn.sologo.ai/temp24h/logo/1a183660-b322-428f-9534-574a45c23acd.png?x-oss-process=image/crop,x_0,y_0,w_400,h_300" alt="" class="logo">
+            <a href="{{ route('homepage') }}"><img src="https://cdn.sologo.ai/temp24h/logo/1a183660-b322-428f-9534-574a45c23acd.png?x-oss-process=image/crop,x_0,y_0,w_400,h_300" alt="" class="logo"></a>
                 </div>
             </a>                   
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
