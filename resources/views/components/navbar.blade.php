@@ -43,7 +43,14 @@
                             Benvenuto, {{ Auth::user()->name }}!
                         </a>
                         <ul class="dropdown-menu dropdown-menu-end">
+                            
                             <li><a class="dropdown-item" href="{{ route('article.create') }}">Crea Articolo</a></li>
+                             @if(Auth::user()->is_revisor)
+                            <li><a class="dropdown-item" href="{{ route('revisor.index') }}">Zona revisore
+                               <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">{{ \App\Models\Article::toBeRevisedCount() }}</span> 
+                            </a></li>
+                            @endif
+                            
                             <li>
                             <form action="/logout" method="POST">
                             @csrf
