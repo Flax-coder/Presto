@@ -1,8 +1,14 @@
 @import 'bootstrap';
 /* @import './style.css'; */
 
+:root {
+    --main: rgb(0, 37, 158);
+    --sec: rgb(238, 105, 16);
+    --acc: aliceblue;
+}
+
 body {
-    background-color: aliceblue;
+    background-color: var(--acc);
 }
 
 .image-container {
@@ -19,30 +25,37 @@ body {
 }
 
 .h1-home {
-    color: blue;
-    
+    color: var(--main);
     text-align: center;
 }
 
-.navbar{
+.navbar {
 
-    background-color: rgb(0, 37, 158);
+    background-color: var(--main);
     height: 90px;
-    
-
+    border-bottom: 1px solid var(--sec);
 }
 
-.navbar-nav{
 
+
+.nav-item {
     margin-left: 165px;
+}
 
+.nav-link {
+    color: var(--sec);
 }
 
 .footer{
 
-    background-color: rgb(0, 37, 158);
+    background-color: var(--main);
     height: 70px;
+    border-top: 1px solid var(--sec);
 
+}
+
+.cr {
+    color: var(--sec);
 }
 
 .logo-footer {
@@ -52,14 +65,26 @@ body {
     border-radius: 150px;
 }
 
-.social-logo {
-    margin-left: 500px;
+.request {
+    display: flex;
+    font-size: 11px;
+    width: 400px;
+    height: 70px;
+    color: var(--sec);
+    align-items: center;
+}
+
+.r-btn {
+    width: 200px;
+    height: 45px;
+    font-size: small;
+
 }
 
 .bi {
     width: 50px;
     height: 50px;
-    color: white;
+    color: var(--sec);
 }
 
 .regist_login{

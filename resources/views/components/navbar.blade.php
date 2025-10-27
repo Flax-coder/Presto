@@ -15,10 +15,10 @@
                 <ul class="navbar-nav w-100">
                     @auth
                     <li class="nav-item">
-                        <a class="nav-link fw-bolder text-white" href="{{route('article.index')}}">Articoli</a>
+                        <a class="nav-link fw-bolder" href="{{route('article.index')}}">Articoli</a>
                     </li>
-                    <li class="nav-item ms-4 dropdown">
-                        <a class="nav-link dropdown-toggle fw-bolder text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Categorie</a>
+                    <li class="nav-item ms-5 dropdown">
+                        <a class="nav-link dropdown-toggle fw-bolder" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Categorie</a>
                         <ul class="dropdown-menu">
                             @foreach ($categories as $category)
                                 <li>
@@ -30,15 +30,15 @@
                             @endforeach
                         </ul>
                     </li>
-                    <li class="nav-item ms-4">
-                        <a class="nav-link fw-bolder text-white" href="#">Contatti</a>
+                    <li class="nav-item ms-5">
+                        <a class="nav-link fw-bolder" href="#">Contatti</a>
                     </li>
-                    <li class="nav-item fw-bolder ms-4">
-                        <a class="nav-link fw-bolder text-white text-nowrap" href="#">Lavora con noi</a>
+                    <li class="nav-item fw-bolder ms-5">
+                        <a class="nav-link fw-bolder text-nowrap" href="#">Lavora con noi</a>
                     </li>
                     
                     <li class="nav-item dropdown d-flex justify-content-end w-100 me-4">
-                        <a class="nav-link dropdown-toggle fw-bolder text-white" href="#"
+                        <a class="nav-link dropdown-toggle fw-bolder" href="#"
                         role="button" data-bs-toggle="dropdown"
                         aria-expanded="false">
                             Benvenuto, {{ Auth::user()->name }}!
@@ -53,7 +53,7 @@
                             @endif
                             
                             <li>
-                            <form action="/logout" method="POST">
+                            <form action="{{ route('logout') }}" method="POST">
                             @csrf
                             <button class="dropdown-item">Esci</button>
                             </form>

@@ -11,12 +11,14 @@
 </head>
 <body>
     <x-navbar/>
+
+    {{ $slot }}
+
+    <br>
+    <br>
+    <br>
+    <br>
     
-     {{ $slot }}
-    <br>
-    <br>
-    <br>
-    <br>
     <x-footer/>
  
     

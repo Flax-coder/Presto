@@ -1,10 +1,6 @@
-
 <x-layout>
-     @if (session()->has('errorMessage'))
-          <div class="alert alert-danger text-center shadow rounded d-flex justify-content-center align-items-center fw-bolder">
-                    {{ session('errorMessage') }}
-          </div>
-    @endif
+    <x-error-message/>
+    <x-message/>
     <div class="container mt-5">
         <div class="row mt-5">
             <div class="col-12 mt-5">
@@ -30,5 +26,4 @@
             </div>
         </div>
     </div>
-
 </x-layout>
