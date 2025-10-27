@@ -36,6 +36,13 @@
                     <li class="nav-item fw-bolder ms-5">
                         <a class="nav-link fw-bolder text-nowrap" href="#">Lavora con noi</a>
                     </li>
+
+                    <form action="{{route('article.search')}}" class="d-flex" role="search" method="GET">
+                        <div class="input-group-lg form-search ">
+                            <input type="search" name="query" class="form-control input-search" placeholder="Search" aria-label="search">
+                            <button type="submit" class="input-group-text btn btn-outline-success" id="basic-addon2">Search</button>
+                        </div>
+                    </form>
                     
                     <li class="nav-item dropdown d-flex justify-content-end w-100 me-4">
                         <a class="nav-link dropdown-toggle fw-bolder" href="#"
