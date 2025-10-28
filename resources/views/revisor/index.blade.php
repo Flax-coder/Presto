@@ -56,8 +56,61 @@
                 <h1 class="fst-italic display-4">Nessun articolo da revisionare</h1>
                 <a class="mt-5 btn btn-success" href="{{route('homepage')}}">Torna all'homepage</a>
             </div>
-        </div>
-            
+        </div>            
         @endif
+
+        <table class="table table-bordered mt-5">
+                <thead>
+                    <tr>
+                        <th>Titolo</th>
+                        <th>Categoria</th>
+                        <th>Creazione</th>
+                        <th>Azioni</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach ($article_accepted as $article_accepted )
+                    <tr>
+                        <td>{{ $article_accepted->title }}</td>
+                        <td>{{ $article_accepted->category->name }}</td>
+                        <td>{{ $article_accepted->created_at->format('d/m/Y H:i') }}</td>
+                        <td class="text-center">
+                            <form action="{{ route('undo', $article_accepted) }}" method="POST">
+                                @csrf
+                                @method('PATCH')
+                                <button class="btn btn-sm btn-danger">Undo</button>
+                            </form>
+                        </td>
+                    </tr>                    
+                    @endforeach    
+                </tbody>
+        </table>
+
+        <table class="table table-bordered mt-5">
+                <thead>
+                    <tr>
+                        <th>Titolo</th>
+                        <th>Categoria</th>
+                        <th>Creazione</th>
+                        <th>Azioni</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach ($article_rejected as $article_rejected )
+                    <tr>
+                        <td>{{ $article_rejected->title }}</td>
+                        <td>{{ $article_rejected->category->name }}</td>
+                        <td>{{ $article_rejected->created_at->format('d/m/Y H:i') }}</td>
+                        <td class="text-center">
+                            <form action="{{ route('undo', $article_rejected) }}" method="POST">
+                                @csrf
+                                @method('PATCH')
+                                <button class="btn btn-sm btn-danger">Undo</button>
+                            </form>
+                        </td>
+                    </tr>                    
+                    @endforeach    
+                </tbody>
+        </table>
     </div>
 </x-layout>

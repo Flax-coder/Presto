@@ -5,10 +5,21 @@
     --main: rgb(0, 37, 158);
     --sec: rgb(238, 105, 16);
     --acc: aliceblue;
+
+    --pr: "Zalando Sans SemiExpanded", sans-serif;
+    --pr2: "Zalando Sans Expanded", sans-serif;    
 }
 
 body {
     background-color: var(--acc);
+}
+
+p {
+    font-family: var(--pr);
+}
+
+li {
+    font-family: var(--pr);
 }
 
 .image-container {
@@ -18,7 +29,6 @@ body {
 }
 
 .logo {
-    object-fit: cover;
     max-width: 170px;
     max-height: 170px;
     border-radius: 150px;
@@ -42,7 +52,7 @@ body {
 }
 
 .nav-item {
-    margin-left: 165px;
+    height: 20px;
 }
 
 .nav-link {
@@ -68,6 +78,10 @@ body {
     border-radius: 150px;
 }
 
+.pfooter{
+    font-size: 15px;
+}
+
 .request {
     display: flex;
     font-size: 11px;
@@ -78,7 +92,7 @@ body {
 }
 
 .r-btn {
-    width: 200px;
+    width: 250px;
     height: 45px;
     font-size: small;
     display: flex;
@@ -98,12 +112,13 @@ body {
 }
 
 .btn{
-    background-color: RGB(0, 37, 158);
-    border: solid 2px hwb(248 94% 3%);
+    background-color: var(--main);
+    border: solid 2px var(--sec);
     border-radius: 30px;
     padding: 10px 20px;
     margin-left: 15px;
-    color: white;
+    color: var(--acc);
+    font-family: var(--pr2);
 }
 
 .btn:hover{
@@ -117,12 +132,13 @@ body {
 .form-search{
     position: relative;
     width: 100%;
-    margin-left: 50px;
+    margin-left: 200px;
     left: 50px;
-    
+    margin-top: -5px;
 }
 
 .input-search{
-    width: 100%;
+    max-width: 200px;
 }
+
 

@@ -15,7 +15,9 @@ class RevisorController extends Controller
     public function index()
     {
         $article_to_check = Article::where('is_accepted', null)->first();
-        return view('revisor.index', compact('article_to_check'));
+        $article_accepted = Article::where('is_accepted', true)->get();
+        $article_rejected = Article::where('is_accepted', false)->get();
+        return view('revisor.index', compact('article_to_check'), compact('article_accepted'), compact('article_rejected'));
     }
 
     public function accept(Article $article)
@@ -28,6 +30,12 @@ class RevisorController extends Controller
     {
         $article->setAccepted(false);
         return redirect()->back()->with('message', "Hai rifiutato l'articolo $article->title");
+    }
+
+    public function undo(Article $article)
+    {
+        $article->setAccepted(null);
+        return redirect()->back()->with('message', "L'articolo $article->title è ora in attesa di accettazione");
     }
 
     public function becomeRevisor()

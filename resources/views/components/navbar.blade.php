@@ -4,7 +4,7 @@
             <a class="navbar-brand" href="#">
                 <div class="image-container">
                 <a href="{{ route('homepage') }}">
-                    <img src="{{ asset('images/Logo.png') }}" class="logo" alt="">
+                    <img src="{{ asset('images/Logo.png') }}" class="logo" alt="Presto.it">
                 </a>
                 </div>
             </a>                   
@@ -12,9 +12,9 @@
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav w-100">
+                <ul class="navbar-nav w-100 mt-2 ms-5">
                     @auth
-                    <li class="nav-item">
+                    <li class="nav-item ms-5">
                         <a class="nav-link fw-bolder" href="{{route('article.index')}}">Articoli</a>
                     </li>
                     <li class="nav-item ms-5 dropdown">
@@ -37,12 +37,15 @@
                         <a class="nav-link fw-bolder text-nowrap" href="#">Lavora con noi</a>
                     </li>
 
-                    <form action="{{route('article.search')}}" class="d-flex" role="search" method="GET">
-                        <div class="input-group-lg form-search ">
-                            <input type="search" name="query" class="form-control input-search" placeholder="Search" aria-label="search">
-                            <button type="submit" class="input-group-text btn btn-outline-success" id="basic-addon2">Search</button>
-                        </div>
-                    </form>
+                    <div class="form-search">
+                        <form action="{{route('article.search')}}" role="search" method="GET">
+                            <div class="input-group-lg d-flex">
+                                <input type="search" name="query" class="form-control input-search" placeholder="Search" aria-label="search">
+                                <button type="submit" class="input-group-text btn btn-outline-success" id="basic-addon2">Search</button>
+                            </div>
+                        </form>
+                    </div>
+                    
                     
                     <li class="nav-item dropdown d-flex justify-content-end w-100 me-4">
                         <a class="nav-link dropdown-toggle fw-bolder" href="#"
