@@ -15,9 +15,8 @@ class RevisorController extends Controller
     public function index()
     {
         $article_to_check = Article::where('is_accepted', null)->first();
-        $article_accepted = Article::where('is_accepted', true)->get();
-        $article_rejected = Article::where('is_accepted', false)->get();
-        return view('revisor.index', compact('article_to_check'), compact('article_accepted'), compact('article_rejected'));
+        $articles = Article::all();
+        return view('revisor.index', compact('article_to_check'), compact('articles'));
     }
 
     public function accept(Article $article)

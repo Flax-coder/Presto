@@ -65,20 +65,28 @@
                         <th>Titolo</th>
                         <th>Categoria</th>
                         <th>Creazione</th>
+                        <th>Status</th>
                         <th>Azioni</th>
                     </tr>
                 </thead>
                 <tbody>
-                    @foreach ($article_accepted as $article_accepted )
+                    @foreach ($articles as $article)
                     <tr>
-                        <td>{{ $article_accepted->title }}</td>
-                        <td>{{ $article_accepted->category->name }}</td>
-                        <td>{{ $article_accepted->created_at->format('d/m/Y H:i') }}</td>
+                        <td>{{ $article->title }}</td>
+                        <td>{{ $article->category->name }}</td>
+                        <td>{{ $article->created_at->format('d/m/Y H:i') }}</td>
                         <td class="text-center">
-                            <form action="{{ route('undo', $article_accepted) }}" method="POST">
+                            @if ($article->is_accepted == 1)
+                                Accettato
+                            @elseif ($article->is_accepted == 0)
+                                Non accettato
+                            @endif
+                        </td>
+                        <td class="text-center">
+                            <form action="{{ route('undo', $article) }}" method="POST">
                                 @csrf
                                 @method('PATCH')
-                                <button class="btn btn-sm btn-danger">Undo</button>
+                                <button class="btn btn-sm btn-danger">Rivedi accettazione</button>
                             </form>
                         </td>
                     </tr>                    
@@ -86,31 +94,5 @@
                 </tbody>
         </table>
 
-        <table class="table table-bordered mt-5">
-                <thead>
-                    <tr>
-                        <th>Titolo</th>
-                        <th>Categoria</th>
-                        <th>Creazione</th>
-                        <th>Azioni</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    @foreach ($article_rejected as $article_rejected )
-                    <tr>
-                        <td>{{ $article_rejected->title }}</td>
-                        <td>{{ $article_rejected->category->name }}</td>
-                        <td>{{ $article_rejected->created_at->format('d/m/Y H:i') }}</td>
-                        <td class="text-center">
-                            <form action="{{ route('undo', $article_rejected) }}" method="POST">
-                                @csrf
-                                @method('PATCH')
-                                <button class="btn btn-sm btn-danger">Undo</button>
-                            </form>
-                        </td>
-                    </tr>                    
-                    @endforeach    
-                </tbody>
-        </table>
     </div>
 </x-layout>
