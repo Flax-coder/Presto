@@ -11,7 +11,7 @@
             <div class="pfooter ms-5">
                 <p class="fw-bolder">Vuoi diventare revisore? Cliccando il bottone a lato farai richiesta al nostro admin--></h5>
             </div>
-            <a href="{{ route('become.revisor') }}" class="btn btn-success r-btn">diventa revisore</a>
+            <a href="{{ route('become.revisor') }}" class="btn btn-success r-btn">Diventa revisore</a>
         </div> 
         <ul class="nav ms-5 list-unstyled d-flex social-logo justify-content-end w-auto"> 
             <li class="ms-3">
