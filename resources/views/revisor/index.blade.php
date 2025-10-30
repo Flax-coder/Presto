@@ -1,9 +1,9 @@
 <x-layout>
     <div class="container-fluid pt-5">
-        <div class="row">
-            <div class="col-3">
-                <div class="rounded shadow bg-body-secondary">
-                    <h1 class="display-5 text-center pb-2">Revisor Dashboard</h1>
+        <div class="row d-flex justify-content-center">
+            <div class="col-6 rev-dashboard">
+               <div class="rounded shadow text-nowrap">
+                    <h1 class="display-5 text-center pb-2 fw-bold">Revisor Dashboard</h1>
                 </div>
             </div>
         </div>

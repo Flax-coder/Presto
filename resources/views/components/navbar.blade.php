@@ -1,23 +1,22 @@
 <div>
-    <nav class="navbar navbar-expand-lg">
-        <div class="container-fluid p-0">
-            <a class="navbar-brand" href="#">
-                <div class="image-container">
+    <nav class="navbar navbar-expand-lg w-100">
+        <div class="d-flex p-0 position-relative w-100">
+            <div class="image-container position-relative start-0">
                 <a href="{{ route('homepage') }}">
                     <img src="{{ asset('images/Logo.png') }}" class="logo" alt="Presto.it">
                 </a>
-                </div>
-            </a>                   
+            </div>
+                               
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav w-100 mt-2 ms-5">
+            <div class="collapse navbar-collapse position-relative start-40 w-100" id="navbarNav">
+                <div class="row w-90 d-flex justify-content-between navbar-nav">
                     @auth
-                    <li class="nav-item ms-5">
+                    <div class="nav-item col-lg-2">
                         <a class="nav-link fw-bolder" href="{{route('article.index')}}">Articoli</a>
-                    </li>
-                    <li class="nav-item ms-5 dropdown">
+                    </div>
+                    <div class="nav-item col-lg-2 dropdown">
                         <a class="nav-link dropdown-toggle fw-bolder" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Categorie</a>
                         <ul class="dropdown-menu">
                             @foreach ($categories as $category)
@@ -29,25 +28,25 @@
                                 @endif
                             @endforeach
                         </ul>
-                    </li>
-                    <li class="nav-item ms-5">
+                    </div>
+                    <div class="nav-item col-lg-2">
                         <a class="nav-link fw-bolder" href="#">Contatti</a>
-                    </li>
-                    <li class="nav-item fw-bolder ms-5">
+                    </div>
+                    <div class="nav-item fw-bolder col-lg-2">
                         <a class="nav-link fw-bolder text-nowrap" href="#">Lavora con noi</a>
-                    </li>
+                    </div>
 
-                    <div class="form-search">
+                    <div class="form-search col-lg-2">
                         <form action="{{route('article.search')}}" role="search" method="GET">
                             <div class="input-group-lg d-flex">
-                                <input type="search" name="query" class="form-control input-search" placeholder="Search" aria-label="search">
-                                <button type="submit" class="input-group-text btn btn-outline-success" id="basic-addon2">Search</button>
+                                <input type="search" name="query" class="input-search fs-5" placeholder="Search" aria-label="search">
+                                <button type="submit" class="btn-search btn-outline-success fw-bolder" id="basic-addon2">Search</button>
                             </div>
                         </form>
                     </div>
+                </div>
                     
-                    
-                    <li class="nav-item dropdown d-flex justify-content-end w-100 me-4">
+                    <div class="nav-user position-absolute dropdown col-lg-2 d-flex ps-5">
                         <a class="nav-link dropdown-toggle fw-bolder" href="#"
                         role="button" data-bs-toggle="dropdown"
                         aria-expanded="false">
@@ -69,20 +68,24 @@
                             </form>
                             </li>
                         </ul>
-                    </li>
+                    </div>
                     @else
-                    <li class="nav-item dropdown d-flex justify-content-end w-100">
+                    <div class="nav-item dropdown col-lg-2 d-flex justify-content-end">
                         <a class="nav-link fw-bolder regist_login" href="{{ route('login') }}">Accedi</a>
-                    </li>
-                    <li class="nav-item me-5">
+                    </div>
+                    <div class="nav-item col-lg-2">
                         <a class="nav-link fw-bolder regist_login" href="{{ route('register') }}">Registrati</a>
-                    </li>
+                    </div>
                     @endauth
-                </ul>
+                
             </div>
         </div>   
     </nav>
 </div>
+
+
+
+
 
 
 
