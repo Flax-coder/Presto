@@ -26,11 +26,11 @@ table {
     font-family: var(--pr);
 }
 
-.image-container {
+/* .image-container {
 
     margin-right: 100px;
     
-}
+} */
 
 .logo {
     max-width: 200px;
@@ -52,7 +52,7 @@ table {
 }
 
 .nav-user {
-    right: 50px;
+    right: 90px;
 }
 
 .nav-link {
@@ -124,7 +124,6 @@ table {
 
 .btn:hover{
    
-    
     cursor: pointer;
     transition: 0.8s;
 

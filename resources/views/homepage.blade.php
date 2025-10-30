@@ -5,11 +5,11 @@
       <x-message/>
         <div class="row mt-5">
             <div class="col-12 mt-4">
-                <h1 class="h1-home">Benvenuti su Presto.it</h1>
+                <h1 class="h1-home">{{ __('ui.welcome_to') }} Presto.it</h1>
             </div>
             <div class="my-3 text-center mt-4">
                 @auth
-                    <a href="{{ route('article.create') }}" class="btn btn-primary fw-bolder">Crea Articolo</a>
+                    <a href="{{ route('article.create') }}" class="btn btn-primary fw-bolder">{{ __('ui.articleCreate') }}</a>
                 @endauth
             </div>
            
@@ -21,7 +21,7 @@
               </div>
               @empty
               <div class="col-12">
-                <h3 class="text-center">Non sono ancora stati creati articoli</h3>
+                <h3 class="text-center">{{ __('ui.noArticlesYet') }}</h3>
               </div>                  
               @endforelse
             </div>

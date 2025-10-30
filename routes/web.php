@@ -21,3 +21,5 @@ Route::get('/revisor/request', [RevisorController::class, 'becomeRevisor'])->mid
 Route::get('/make/revisor/{user}', [RevisorController::class, 'makeRevisor'])->name('make.revisor');
 
 Route::get('/search/article', [PageController::class, 'searchArticles'])->name('article.search');
+
+Route::post('/lingua/{lang}', [PageController::class , 'setLanguage'])->name('setLocale');

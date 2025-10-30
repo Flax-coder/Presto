@@ -1,5 +1,8 @@
 <div>
     <nav class="navbar navbar-expand-lg w-100">
+        <x-_locale lang="it"/>
+        <x-_locale lang="en"/>
+        <x-_locale lang="es"/>
         <div class="d-flex p-0 position-relative w-100">
             <div class="image-container position-relative start-0">
                 <a href="{{ route('homepage') }}">
@@ -14,14 +17,14 @@
                 <div class="row w-90 d-flex justify-content-between navbar-nav">
                     @auth
                     <div class="nav-item col-lg-2 h-100">
-                        <a class="nav-link fw-bolder" href="{{route('article.index')}}">Articoli</a>
+                        <a class="nav-link fw-bolder" href="{{route('article.index')}}">{{ __('ui.articles') }}</a>
                     </div>
                     <div class="nav-item col-lg-2 h-100 dropdown">
-                        <a class="nav-link dropdown-toggle fw-bolder" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Categorie</a>
+                        <a class="nav-link dropdown-toggle fw-bolder" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">{{ __('ui.categories') }}</a>
                         <ul class="dropdown-menu">
                             @foreach ($categories as $category)
                                 <li>
-                                    <a href="{{ route('byCategory', ['category' => $category]) }}" class="dropdown-item text-capitalize">{{ $category->name }}</a>
+                                    <a href="{{ route('byCategory', ['category' => $category]) }}" class="dropdown-item text-capitalize">{{ __("ui.$category->name") }}</a>
                                 </li>
                                 @if (!$loop->last)
                                     <hr class="dropdown-divider">
@@ -30,17 +33,17 @@
                         </ul>
                     </div>
                     <div class="nav-item col-lg-2 h-100">
-                        <a class="nav-link fw-bolder" href="#">Contatti</a>
+                        <a class="nav-link fw-bolder" href="#">{{ __('ui.contacts') }}</a>
                     </div>
                     <div class="nav-item fw-bolder col-lg-2 h-100">
-                        <a class="nav-link fw-bolder text-nowrap" href="#">Lavora con noi</a>
+                        <a class="nav-link fw-bolder text-nowrap" href="#">{{ __('ui.workWithUs') }}</a>
                     </div>
 
                     <div class="form-search col-lg-2">
                         <form action="{{route('article.search')}}" role="search" method="GET">
                             <div class="input-group-lg d-flex">
                                 <input type="search" name="query" class="input-search fs-5" placeholder="Search" aria-label="search">
-                                <button type="submit" class="btn-search btn-outline-success fw-bolder" id="basic-addon2">Search</button>
+                                <button type="submit" class="btn-search btn-outline-success fw-bolder" id="basic-addon2">{{ __('ui.search') }}</button>
                             </div>
                         </form>
                     </div>
@@ -50,13 +53,13 @@
                         <a class="nav-link dropdown-toggle fw-bolder" href="#"
                         role="button" data-bs-toggle="dropdown"
                         aria-expanded="false">
-                            Benvenuto, {{ Auth::user()->name }}!
+                            {{ __('ui.welcome') }}, {{ Auth::user()->name }}!
                         </a>
                         <ul class="dropdown-menu dropdown-menu-end">
                             
-                            <li><a class="dropdown-item" href="{{ route('article.create') }}">Crea Articolo</a></li>
+                            <li><a class="dropdown-item" href="{{ route('article.create') }}">{{ __('ui.articleCreate') }}</a></li>
                              @if(Auth::user()->is_revisor)
-                            <li><a class="dropdown-item" href="{{ route('revisor.index') }}">Zona revisore
+                            <li><a class="dropdown-item" href="{{ route('revisor.index') }}">{{ __('ui.revisorZone') }}
                                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">{{ \App\Models\Article::toBeRevisedCount() }}</span> 
                             </a></li>
                             @endif
@@ -64,20 +67,19 @@
                             <li>
                             <form action="{{ route('logout') }}" method="POST">
                             @csrf
-                            <button class="dropdown-item">Esci</button>
+                            <button class="dropdown-item">{{ __('ui.logOut') }}</button>
                             </form>
                             </li>
                         </ul>
                     </div>
                     @else
                     <div class="nav-item dropdown col-lg-2 d-flex justify-content-end">
-                        <a class="nav-link fw-bolder regist_login" href="{{ route('login') }}">Accedi</a>
+                        <a class="nav-link fw-bolder regist_login" href="{{ route('login') }}">{{ __('ui.logIn') }}</a>
                     </div>
                     <div class="nav-item col-lg-2">
-                        <a class="nav-link fw-bolder regist_login" href="{{ route('register') }}">Registrati</a>
+                        <a class="nav-link fw-bolder regist_login" href="{{ route('register') }}">{{ __('ui.register') }}</a>
                     </div>
                     @endauth
-                
             </div>
         </div>   
     </nav>

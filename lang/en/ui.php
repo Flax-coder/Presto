@@ -1,0 +1,30 @@
+<?php
+
+return 
+    [
+        'hello' => 'Hello',
+        'allArticles' => 'All the articles',
+        'welcome_to' => 'Welcome to',
+        'articles' => 'Articles',
+        'contacts' => 'Contacts',
+        'workWithUs' => 'Join our team',
+        'welcome' => 'Welcome',
+        'categories' => 'Categories',
+        'articleCreate' => 'Create article',
+        'revisorZone' => 'Revisor zone',
+        'search' => 'Search',
+        'logIn' => 'Log in',
+        'register' => 'Register',
+        'logOut'=> 'Log out',
+        'noArticlesYet' => 'No articles have been created yet',
+        'elettronica'=> 'Electronics',         
+        'abbigliamento' => 'Fashion',
+        'salute e bellezza' => 'Health & Beauty',
+        'casa e giardinaggio' => 'Home & Garden',
+        'giocattoli' => 'Toys',
+        'sport' => 'Sports',
+        'animali domestici' => 'Pet Supplies',
+        'libri e riviste' => 'Books & Magazines',
+        'accessori' => 'Accessories',
+        'motori' => 'Automotive',
+    ];
