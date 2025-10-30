@@ -10,13 +10,13 @@
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse position-relative start-40 w-100" id="navbarNav">
+            <div class="collapse navbar-collapse position-relative start-40" id="navbarNav">
                 <div class="row w-90 d-flex justify-content-between navbar-nav">
                     @auth
-                    <div class="nav-item col-lg-2">
+                    <div class="nav-item col-lg-2 h-100">
                         <a class="nav-link fw-bolder" href="{{route('article.index')}}">Articoli</a>
                     </div>
-                    <div class="nav-item col-lg-2 dropdown">
+                    <div class="nav-item col-lg-2 h-100 dropdown">
                         <a class="nav-link dropdown-toggle fw-bolder" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Categorie</a>
                         <ul class="dropdown-menu">
                             @foreach ($categories as $category)
@@ -29,10 +29,10 @@
                             @endforeach
                         </ul>
                     </div>
-                    <div class="nav-item col-lg-2">
+                    <div class="nav-item col-lg-2 h-100">
                         <a class="nav-link fw-bolder" href="#">Contatti</a>
                     </div>
-                    <div class="nav-item fw-bolder col-lg-2">
+                    <div class="nav-item fw-bolder col-lg-2 h-100">
                         <a class="nav-link fw-bolder text-nowrap" href="#">Lavora con noi</a>
                     </div>
 
