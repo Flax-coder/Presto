@@ -11,7 +11,7 @@ return
         'welcome' => 'Welcome',
         'categories' => 'Categories',
         'articleCreate' => 'Create article',
-        'revisorZone' => 'Revisor zone',
+        'revisorZone' => 'Reviewer zone',
         'search' => 'Search',
         'logIn' => 'Log in',
         'register' => 'Register',
@@ -27,4 +27,7 @@ return
         'libri e riviste' => 'Books & Magazines',
         'accessori' => 'Accessories',
         'motori' => 'Automotive',
+        'labelBecomeRevisor' => 'Do you want to become a reviewer?',
+        'byClick' => 'By clicking the button on the side, you’ll send a request to our admin',
+        'becameRevisor' => 'Become Reviewer'
     ];

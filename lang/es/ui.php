@@ -26,4 +26,7 @@ return
         'libri e riviste' => 'Libros y Revistas',
         'accessori' => 'Accesorios',
         'motori' => 'Automoción',
+        'labelBecomeRevisor' => '¿Quieres convertirte en revisor?',
+        'byClick' => 'Al hacer clic en el botón de al lado, enviarás una solicitud a nuestro administrador',
+        'becameRevisor' => 'Conviértete en revisor'
     ];

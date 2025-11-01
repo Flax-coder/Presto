@@ -25,5 +25,8 @@ return
         'animali domestici' => 'Animali domestici',
         'libri e riviste' => 'Libri e riviste',
         'accessori' => 'Accessori',
-        'motori' => 'Motori'
+        'motori' => 'Motori',
+        'labelBecomeRevisor' => 'Vuoi diventare revisore?',
+        'byClick' => 'Cliccando il bottone a lato farai richiesta al nostro admin',
+        'becameRevisor' => 'Diventa Revisore'
     ];

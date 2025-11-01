@@ -5,6 +5,8 @@
     --main: rgb(0, 37, 158);
     --sec: rgb(238, 105, 16);
     --acc: aliceblue;
+    --btn: rgb(25, 135, 84);
+
 
     --pr: "Zalando Sans SemiExpanded", sans-serif;
     --pr2: "Zalando Sans Expanded", sans-serif;    
@@ -24,6 +26,11 @@ li {
 
 table {
     font-family: var(--pr);
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: var(--pr2);
+    color: var(--sec);
 }
 
 /* .image-container {
@@ -55,9 +62,25 @@ table {
     right: 90px;
 }
 
+.nav-user1 {
+    right: 90px;
+    top: 45px;
+}
+
 .nav-link {
     color: var(--sec);
     font-size: large;
+}
+
+.nav-link:hover {
+    cursor: pointer;
+    transition: 0.8s;
+    color: var(--acc);
+}
+
+.lang-dropdown {
+    width: 80px !important;
+    height: 80px;
 }
 
 .footer{
@@ -73,33 +96,35 @@ table {
 }
 
 .logo-footer {
-    object-fit: cover;
-    max-width: 120px;
-    max-height: 120px;
+    z-index: 1;
+    max-width: 180px;
+    max-height: 180px;
     border-radius: 150px;
 }
 
-.pfooter{
-    font-size: 15px;
-}
 
 .request {
+    font-size: 15px;
     display: flex;
-    font-size: 11px;
-    width: 400px;
-    height: 70px;
     color: var(--sec);
     align-items: center;
 }
 
-.r-btn {
+.copyright {
+    margin-left: 250px;
+}
+
+.footer-btn {
     width: 250px;
     height: 45px;
-    font-size: small;
+    font-size: large;
     display: flex;
     justify-content: center;
     align-items: center;
     margin-bottom: 5px;
+    border: solid 2px var(--sec);
+    border-radius: 30px;
+    font-family: var(--pr2);
 }
 
 .bi {
@@ -108,24 +133,33 @@ table {
     color: var(--sec);
 }
 
-.regist_login{
-    color: RGB(246, 96, 63);
+
+.card-btn {
+
+    border: solid 2px var(--sec);
+    border-radius: 30px;
+    color: var(--acc);
+    font-family: var(--pr2);
+    background-color: var(--main);
+    font-weight: 800;
 }
 
-.btn{
-    background-color: var(--main);
+.btn-create {
     border: solid 2px var(--sec);
     border-radius: 30px;
     padding: 10px 20px;
     margin-left: 15px;
-    color: var(--sec);
+    color: var(--acc);
     font-family: var(--pr2);
+    font-size: larger;
+    background-color: var(--btn);
 }
 
 .btn:hover{
    
     cursor: pointer;
     transition: 0.8s;
+    background-color: var(--sec);
 
 }
 

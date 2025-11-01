@@ -13,8 +13,14 @@
     <link rel="icon" type="image/png" href="{{ asset('images/Logo.png') }}">
 </head>
 <body>
+
     <x-navbar/>
 
+    <br>
+    <br>
+    <br>
+    <br>
+    
     {{ $slot }}
 
     <br>

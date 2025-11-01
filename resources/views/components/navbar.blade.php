@@ -1,8 +1,35 @@
 <div>
-    <nav class="navbar navbar-expand-lg w-100">
-        <x-_locale lang="it"/>
-        <x-_locale lang="en"/>
-        <x-_locale lang="es"/>
+    <nav class="navbar navbar-expand-lg w-100 fixed-top">
+
+        @php
+        $current = session('locale', app()->getLocale());
+        @endphp
+
+        <div class="dropdown ms-5">
+            <a 
+                class="nav-link dropdown-toggle fw-bolder" href="#"
+                role="button" 
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+                >
+                    {{ strtoupper($current) }}.
+            </a>
+                <ul class="dropdown-menu" style="min-width: 10px">
+                            
+                    <li>
+                        <a class="dropdown-item"><x-_locale lang="en" /></a>
+                    </li>
+                             
+                    <li>
+                        <a class="dropdown-item"><x-_locale lang="it" /></a>
+                    </li>
+                            
+                    <li>
+                        <a class="dropdown-item"><x-_locale lang="es" /></a>
+                    </li>
+                </ul>
+        </div>
+        
         <div class="d-flex p-0 position-relative w-100">
             <div class="image-container position-relative start-0">
                 <a href="{{ route('homepage') }}">
@@ -14,7 +41,7 @@
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse position-relative start-40" id="navbarNav">
-                <div class="row w-90 d-flex justify-content-between navbar-nav">
+                <div class="row w-90 d-flex justify-content-between navbar-nav ms-5">
                     @auth
                     <div class="nav-item col-lg-2 h-100">
                         <a class="nav-link fw-bolder" href="{{route('article.index')}}">{{ __('ui.articles') }}</a>
@@ -73,11 +100,13 @@
                         </ul>
                     </div>
                     @else
-                    <div class="nav-item dropdown col-lg-2 d-flex justify-content-end">
+                    <div class="nav-user1 position-absolute dropdown col-lg-2 d-flex ps-5">
+                        <div class="nav-item dropdown col-lg-2 d-flex justify-content-end">
                         <a class="nav-link fw-bolder regist_login" href="{{ route('login') }}">{{ __('ui.logIn') }}</a>
-                    </div>
-                    <div class="nav-item col-lg-2">
-                        <a class="nav-link fw-bolder regist_login" href="{{ route('register') }}">{{ __('ui.register') }}</a>
+                        </div>
+                        <div class="nav-item col-lg-2">
+                            <a class="nav-link fw-bolder regist_login" href="{{ route('register') }}">{{ __('ui.register') }}</a>
+                        </div>
                     </div>
                     @endauth
             </div>
