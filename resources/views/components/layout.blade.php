@@ -15,11 +15,18 @@
 <body>
 
     <x-navbar/>
-
+    
     <br>
     <br>
     <br>
     <br>
+    <br>
+    
+    
+    <div class="container">
+        <x-search/>
+    </div>
+    
     
     {{ $slot }}
 

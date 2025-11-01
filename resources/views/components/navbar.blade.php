@@ -5,7 +5,7 @@
         $current = session('locale', app()->getLocale());
         @endphp
 
-        <div class="dropdown ms-5">
+        <div class="dropdown ms-3">
             <a 
                 class="nav-link dropdown-toggle fw-bolder" href="#"
                 role="button" 
@@ -40,10 +40,10 @@
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse position-relative start-40" id="navbarNav">
-                <div class="row w-90 d-flex justify-content-between navbar-nav ms-5">
+            <div class="collapse navbar-collapse w-100 start-40" id="navbarNav">
+                <div class="row w-70 d-flex justify-content-between ms-5">
                     @auth
-                    <div class="nav-item col-lg-2 h-100">
+                    <div class="nav-item col-lg-2">
                         <a class="nav-link fw-bolder" href="{{route('article.index')}}">{{ __('ui.articles') }}</a>
                     </div>
                     <div class="nav-item col-lg-2 h-100 dropdown">
@@ -65,18 +65,7 @@
                     <div class="nav-item fw-bolder col-lg-2 h-100">
                         <a class="nav-link fw-bolder text-nowrap" href="#">{{ __('ui.workWithUs') }}</a>
                     </div>
-
-                    <div class="form-search col-lg-2">
-                        <form action="{{route('article.search')}}" role="search" method="GET">
-                            <div class="input-group-lg d-flex">
-                                <input type="search" name="query" class="input-search fs-5" placeholder="Search" aria-label="search">
-                                <button type="submit" class="btn-search btn-outline-success fw-bolder" id="basic-addon2">{{ __('ui.search') }}</button>
-                            </div>
-                        </form>
-                    </div>
-                </div>
-                    
-                    <div class="nav-user position-absolute dropdown col-lg-2 d-flex ps-5">
+                    <div class="position-relative dropdown nav-user col-lg-2 d-flex">
                         <a class="nav-link dropdown-toggle fw-bolder" href="#"
                         role="button" data-bs-toggle="dropdown"
                         aria-expanded="false">
@@ -109,6 +98,9 @@
                         </div>
                     </div>
                     @endauth
+                </div>
+                    
+                    
             </div>
         </div>   
     </nav>
