@@ -65,7 +65,7 @@
                     <div class="nav-item fw-bolder col-lg-2 h-100">
                         <a class="nav-link fw-bolder text-nowrap" href="#">{{ __('ui.workWithUs') }}</a>
                     </div>
-                    <div class="position-relative dropdown nav-user col-lg-2 d-flex">
+                    <div class=" dropdown nav-user col-lg-2 d-flex">
                         <a class="nav-link dropdown-toggle fw-bolder" href="#"
                         role="button" data-bs-toggle="dropdown"
                         aria-expanded="false">
@@ -90,8 +90,8 @@
                     </div>
                     @else
                     <div class="nav-user1 position-absolute dropdown col-lg-2 d-flex ps-5">
-                        <div class="nav-item dropdown col-lg-2 d-flex justify-content-end">
-                        <a class="nav-link fw-bolder regist_login" href="{{ route('login') }}">{{ __('ui.logIn') }}</a>
+                        <div class="nav-item dropdown col-lg-2 d-flex justify-content-end me-5">
+                        <a class="nav-link fw-bolder regist_login text-nowrap" href="{{ route('login') }}">{{ __('ui.logIn') }}</a>
                         </div>
                         <div class="nav-item col-lg-2">
                             <a class="nav-link fw-bolder regist_login" href="{{ route('register') }}">{{ __('ui.register') }}</a>

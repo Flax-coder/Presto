@@ -2,7 +2,7 @@
     <div class="container-fluid">
         <div class="row justify-content-center align-items-center text-center ">
             <div class="col-12 mt-5">
-                <h1 class="display-1">Tutti gli articoli</h1>
+                <h2 class="display-1">Tutti gli articoli</h2>
             </div>
 
         </div>

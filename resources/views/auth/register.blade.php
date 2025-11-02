@@ -1,8 +1,8 @@
 <x-layout title="Registrati">
 
 <div class="container mt-5">
-    <div class="row">
-        <h1>Registrati</h1>
+    <div class="row justify-content-center">
+        <h1 class="text-center">Registrati</h1>
         @if ($errors->any())
     <div class="alert alert-danger">
         <ul>
@@ -46,12 +46,17 @@
                             <span class="small text-danger">{{ $message }}</span>
                     @enderror
                 </div>
-                
-                <div class="col-12 mt-5">
-                    <button type="submit" class="btn fw-bolder">Registrati</button>
+
+                <div class="mt-2">
+                    Hai già un account?
+                    <a href="{{ route('login') }}">Accedi</a>
+                </div>
+
+                <div class="col-12 mt-5 text-center">
+                    <button type="submit" class="btn fw-bolder btn-create">Registrati</button>
                 </div>
             </form>
-        </div>
+         </div>
     </div>
 </div>
 

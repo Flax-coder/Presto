@@ -7,13 +7,13 @@
             <div class="col-12 mt-4">
                 <h1 class="h1-home">{{ __('ui.welcome_to') }} Presto.it</h1>
             </div>
-            <h3 class="mt-2">Annunci attivi:</h3>
+            
             <div class="my-3 text-center mt-4">
                 @auth
                     <a href="{{ route('article.create') }}" class="btn btn-create fw-bolder">{{ __('ui.articleCreate') }}</a>
                 @endauth
             </div>
-           
+            <h3 class="mt-2">Annunci attivi:</h3>
             <div class="row justify-content-center align-items-center py-1">
               @forelse ($articles as $article)
                   

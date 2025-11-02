@@ -174,14 +174,18 @@ h1, h2, h3, h4, h5 {
 
 .input-search{
     
-    max-width: 200px;
-    max-height: 50px;
+    /* max-width: 200px;
+    max-height: 220px; */
     border-start-start-radius: 30px;
     border-end-start-radius: 30px;
     border: solid 2px var(--sec);
     border-right: 5px;
-    padding-left: 15px;
-
+    /* padding-left: 15px; */
+    
+    width: 50%;
+    padding: 10px;
+    border: 1px solid #ccc ;
+    box-sizing: border-box;
 }
 
 .btn-search{
@@ -193,7 +197,7 @@ h1, h2, h3, h4, h5 {
     color: var(--sec);
     font-family: var(--pr2);
     width: 100px;
-    height: 50px;
+    height: 58px;
     
 }
 
@@ -214,3 +218,13 @@ h1, h2, h3, h4, h5 {
     color: var(--sec);
 
 }
+
+.form-search{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+
+}
+

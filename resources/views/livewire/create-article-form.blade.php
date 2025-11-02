@@ -36,7 +36,7 @@
             @enderror
         </div>
         <div class="d-flex justify-content-center">
-            <button type="submit" class="btn fw-bolder">
+            <button type="submit" class="btn btn-create fw-bolder">
                 Crea
             </button>
         </div>
