@@ -1,8 +1,7 @@
 <x-layout title="Registrati">
 
 <div class="container mt-5">
-    <div class="row justify-content-center">
-        <h1 class="text-center">Registrati</h1>
+    <div class="row justify-content-end">
         @if ($errors->any())
     <div class="alert alert-danger">
         <ul>
@@ -12,7 +11,13 @@
         </ul>
     </div>
     @endif
+
+        <div class="col-lg-8">
+            <img src="images/foto-pc.jpg" class="logo-register" alt="Presto.it">
+        </div>
+
         <div class="col-lg-4">
+            <h1>Registrati</h1>
             <form method="POST" action="{{route('register')}}">
                 @csrf
                 <div class='col-12'>

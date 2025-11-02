@@ -69,7 +69,7 @@
 
                     <div class="dropdown-menu nav-user col-lg-2 d-flex position-relative">
                     <a 
-                        class="nav-link dropdown-toggle fw-bolder" href="#"
+                        class="nav-link-user dropdown-toggle fw-bolder" href="#"
                         role="button" 
                         data-bs-toggle="dropdown"
                         aria-expanded="false">

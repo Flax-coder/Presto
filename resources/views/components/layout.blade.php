@@ -23,9 +23,7 @@
     <br>
     
     
-    <div class="container">
-        <x-search/>
-    </div>
+   
     
     
     {{ $slot }}

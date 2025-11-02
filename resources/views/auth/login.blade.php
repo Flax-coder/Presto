@@ -2,10 +2,7 @@
 
 <div class="container mt-5">
     <div class="row justify-content-center">
-        <h1 class="text-center">Accedi</h1>
-
-        <span class="reg-label text-center">Prima volta su Presto.it?</span>
-        <a class="text-center" href="{{ route('register') }}">Crea un account</a>
+        
         @if ($errors->any())
             <div class="alert alert-danger">
                 <ul>
@@ -15,7 +12,18 @@
                 </ul>
             </div>
         @endif
+
+         <div class="col-lg-8">
+            <img src="images/foto-accedi.jpg" class="logo-register" alt="Presto.it">
+        </div>
+
         <div class="col-lg-4">
+            <h1 class="">Accedi</h1>
+
+            <span class="reg-label text-center">Prima volta su Presto.it?</span>
+            <a class="text-center" href="{{ route('register') }}">Crea un account</a>
+            <br>
+            <br>
             <form method="POST" action="{{route('login')}}">
                 @csrf
                 <div class='col-12'>

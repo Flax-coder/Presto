@@ -64,8 +64,8 @@ h1, h2, h3, h4, h5 {
 
 .nav-items {
     position: relative;
-    left: 290px;
-    width: 80rem;
+    left: 220px;
+    width: 60rem;
 }
 
 .nav-user {
@@ -73,7 +73,15 @@ h1, h2, h3, h4, h5 {
     height: 30px;
     position: relative;
     border: 0cm;
-    top: -6px;
+    top: -8px;
+    left: 40px;
+}
+
+.nav-link-user {
+    color: var(--acc);
+    font-size: large;
+    font-family: var(--pr2);
+    text-decoration: none;
 }
 
 .navbar-toggler {
@@ -85,7 +93,7 @@ h1, h2, h3, h4, h5 {
     background-color: var(--main);
     height: 30px;
     position: relative;
-    left: 70rem;
+    left:40rem;
     bottom: auto;
     border: 0cm;
     margin-right: 10px;
@@ -97,6 +105,7 @@ h1, h2, h3, h4, h5 {
     font-size: large;
     font-family: var(--pr2);
 }
+
 
 .nav-link:focus {
     cursor: pointer;
@@ -259,3 +268,8 @@ h1, h2, h3, h4, h5 {
 
 }
 
+.logo-register{
+    width: 80%; /* Fa sì che l'immagine occupi il 100% della larghezza del suo contenitore */
+    height: 350px; /* Mantiene le proporzioni dell'immagine */
+    display: flex;
+}

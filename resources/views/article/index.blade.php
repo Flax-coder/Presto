@@ -1,4 +1,7 @@
 <x-layout>
+     <div class="container">
+        <x-search/>
+    </div>
     <div class="container-fluid">
         <div class="row justify-content-center align-items-center text-center ">
             <div class="col-12 mt-5">
