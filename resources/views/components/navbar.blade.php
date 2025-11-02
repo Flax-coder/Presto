@@ -40,8 +40,9 @@
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse w-100 start-40" id="navbarNav">
-                <div class="row w-70 d-flex justify-content-between ms-5">
+
+            <div class="collapse navbar-collapse start-40" id="navbarNav">
+                <div class="row d-flex justify-content-around ms-5 nav-items">
                     @auth
                     <div class="nav-item col-lg-2">
                         <a class="nav-link fw-bolder" href="{{route('article.index')}}">{{ __('ui.articles') }}</a>
@@ -65,42 +66,45 @@
                     <div class="nav-item fw-bolder col-lg-2 h-100">
                         <a class="nav-link fw-bolder text-nowrap" href="#">{{ __('ui.workWithUs') }}</a>
                     </div>
-                    <div class=" dropdown nav-user col-lg-2 d-flex">
-                        <a class="nav-link dropdown-toggle fw-bolder" href="#"
-                        role="button" data-bs-toggle="dropdown"
+
+                    <div class="dropdown-menu nav-user col-lg-2 d-flex position-relative">
+                    <a 
+                        class="nav-link dropdown-toggle fw-bolder" href="#"
+                        role="button" 
+                        data-bs-toggle="dropdown"
                         aria-expanded="false">
                             {{ __('ui.welcome') }}, {{ Auth::user()->name }}!
                         </a>
-                        <ul class="dropdown-menu dropdown-menu-end">
-                            
-                            <li><a class="dropdown-item" href="{{ route('article.create') }}">{{ __('ui.articleCreate') }}</a></li>
-                             @if(Auth::user()->is_revisor)
-                            <li><a class="dropdown-item" href="{{ route('revisor.index') }}">{{ __('ui.revisorZone') }}
-                               <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">{{ \App\Models\Article::toBeRevisedCount() }}</span> 
-                            </a></li>
-                            @endif
-                            
-                            <li>
-                            <form action="{{ route('logout') }}" method="POST">
-                            @csrf
-                            <button class="dropdown-item">{{ __('ui.logOut') }}</button>
-                            </form>
-                            </li>
-                        </ul>
-                    </div>
-                    @else
-                    <div class="nav-user1 position-absolute dropdown col-lg-2 d-flex ps-5">
-                        <div class="nav-item dropdown col-lg-2 d-flex justify-content-end me-5">
-                        <a class="nav-link fw-bolder regist_login text-nowrap" href="{{ route('login') }}">{{ __('ui.logIn') }}</a>
-                        </div>
-                        <div class="nav-item col-lg-2">
-                            <a class="nav-link fw-bolder regist_login" href="{{ route('register') }}">{{ __('ui.register') }}</a>
-                        </div>
-                    </div>
-                    @endauth
+                    <ul class="dropdown-menu dropdown-menu-end">                            
+                        <li>
+                            <a class="dropdown-item" href="{{ route('article.create') }}">{{ __('ui.articleCreate') }}</a>
+                        </li>
+                        @if(Auth::user()->is_revisor)
+                        <li>
+                            <a class="dropdown-item" href="{{ route('revisor.index') }}">{{ __('ui.revisorZone') }}
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">{{ \App\Models\Article::toBeRevisedCount() }}</span> 
+                            </a>
+                        </li>
+                        @endif                            
+                        <li>
+                        <form action="{{ route('logout') }}" method="POST">
+                        @csrf
+                        <button class="dropdown-item">{{ __('ui.logOut') }}</button>
+                        </form>
+                        </li>
+                    </ul>
                 </div>
-                    
-                    
+                @else
+                <div class="nav-user1 dropdown d-flex">
+                    <div class="nav-item dropdown col-lg-2 d-flex justify-content-end me-5">
+                        <a class="nav-link fw-bolder regist_login text-nowrap" href="{{ route('login') }}">{{ __('ui.logIn') }}</a>
+                    </div>
+                    <div class="nav-item col-lg-2">
+                        <a class="nav-link fw-bolder regist_login" href="{{ route('register') }}">{{ __('ui.register') }}</a>
+                    </div>
+                </div>
+                @endauth
+                </div>
             </div>
         </div>   
     </nav>

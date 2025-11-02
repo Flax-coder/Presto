@@ -41,9 +41,12 @@ h1, h2, h3, h4, h5 {
 } */
 
 .logo {
-    max-width: 200px;
-    max-height: 200px;
-    border-radius: 150px;
+    max-width: 250px;
+    max-height: 250px;
+    border-radius: 100%;
+    position: absolute;
+    top: -70px;
+
 }
 
 .h1-home {
@@ -59,18 +62,46 @@ h1, h2, h3, h4, h5 {
     width: 100%;
 }
 
-.nav-user{
-    margin-left: 130px;
+.nav-items {
+    position: relative;
+    left: 290px;
+    width: 80rem;
+}
+
+.nav-user {
+    background-color: var(--main);
+    height: 30px;
+    position: relative;
+    border: 0cm;
+    top: -6px;
+}
+
+.navbar-toggler {
+    position: relative;
+    left: 50rem;
 }
 
 .nav-user1 {
-    right: 90px;
-    top: 45px;
+    background-color: var(--main);
+    height: 30px;
+    position: relative;
+    left: 70rem;
+    bottom: auto;
+    border: 0cm;
+    margin-right: 10px;
 }
+
 
 .nav-link {
     color: var(--sec);
     font-size: large;
+    font-family: var(--pr2);
+}
+
+.nav-link:focus {
+    cursor: pointer;
+    transition: 0.8s;
+    color: var(--acc);
 }
 
 .nav-link:hover {

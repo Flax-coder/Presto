@@ -13,7 +13,7 @@
                     <a href="{{ route('article.create') }}" class="btn btn-create fw-bolder">{{ __('ui.articleCreate') }}</a>
                 @endauth
             </div>
-            <h3 class="mt-2">Annunci attivi:</h3>
+            <h3 class="mt-2">Gli ultimi annunci:</h3>
             <div class="row justify-content-center align-items-center py-1">
               @forelse ($articles as $article)
                   
