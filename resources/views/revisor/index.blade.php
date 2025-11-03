@@ -24,7 +24,7 @@
                         @foreach ($article_to_check->images as $key => $image)
                             <div class="col-6 col-md-4 mb-4">
                                 <img 
-                                    src="{{ Storage::url($image->path) }}" 
+                                    src="{{ $image->getUrl(300, 300) }}" 
                                     alt="Immagine {{ $key + 1 }} dell'articolo {{ $article_to_check->title }}" 
                                     class="img-fluid rounded shadow"
                                     >

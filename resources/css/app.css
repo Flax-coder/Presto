@@ -62,10 +62,14 @@ h1, h2, h3, h4, h5 {
     width: 100%;
 }
 
+/* .navbar-collapse {
+    max-width: 90rem !important;
+} */
+
 .nav-items {
     position: relative;
     left: 220px;
-    width: 60rem;
+    max-width: 80rem;
 }
 
 .nav-user {
@@ -204,24 +208,12 @@ h1, h2, h3, h4, h5 {
 
 }
 
-
-
-/* .form-search{
-    
-     /* margin-left: 20px; */
-
-
-
 .input-search{
     
-    /* max-width: 200px;
-    max-height: 220px; */
     border-start-start-radius: 30px;
     border-end-start-radius: 30px;
     border: solid 2px var(--sec);
     border-right: 5px;
-    /* padding-left: 15px; */
-    
     width: 50%;
     padding: 10px;
     border: 1px solid #ccc ;
