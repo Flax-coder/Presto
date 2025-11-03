@@ -37,9 +37,8 @@ class CreateArticleForm extends Component
         ]);
 
         if (count($this->images) > 0) {
-
             foreach($this->images as $image){
-                $this->article->images()->create(['path' => $image->store('images','public')]);
+                $this->article->images()->create(['path' => $image->store('images', 'public')]);
             }
         }
 

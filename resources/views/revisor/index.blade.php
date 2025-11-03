@@ -20,12 +20,23 @@
         <div class="row justify-content-center pt-5">
             <div class="col-md-8">
                 <div class="row justify-content-center">
-                    @for ($i = 0; $i < 6; $i++)
-                    <div class="col-6 col-md-4 mb-4 text-center">
-                        <img class="img-fluid rounded shadow" src="https://picsum.photos/300" alt="immagine segnaposto">
-                    </div>
-
-                    @endfor
+                    @if ($article_to_check->images->count())
+                        @foreach ($article_to_check->images as $key => $image)
+                            <div class="col-6 col-md-4 mb-4">
+                                <img 
+                                    src="{{ Storage::url($image->path) }}" 
+                                    alt="Immagine {{ $key + 1 }} dell'articolo {{ $article_to_check->title }}" 
+                                    class="img-fluid rounded shadow"
+                                    >
+                            </div>
+                        @endforeach
+                    @else
+                        @for ($i = 0; $i < 6; $i++)
+                        <div class="col-6 col-md-4 mb-4 text-center">
+                            <img class="img-fluid rounded shadow" src="https://picsum.photos/300" alt="immagine segnaposto">
+                        </div>
+                        @endfor
+                    @endif                    
                 </div>
             </div>
             <div class="col-md-4 ps-4 d-flex flex-column justify-content-beetween">

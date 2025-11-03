@@ -56,7 +56,7 @@ class Article extends Model
         ];
     }
 
-    public function image(): HasMany
+    public function images(): HasMany
     {
         return $this->hasMany(Image::class);
     }
