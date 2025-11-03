@@ -273,3 +273,12 @@ h1, h2, h3, h4, h5 {
     height: 350px; /* Mantiene le proporzioni dell'immagine */
     display: flex;
 }
+
+
+.img-preview{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 120px;
+    width: 120px;
+}
