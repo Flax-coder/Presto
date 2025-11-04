@@ -97,7 +97,7 @@
                     </div>
                     @else
                     <div class="nav-user1 dropdown d-flex">
-                        <div class="nav-item dropdown col-lg-2 d-flex justify-content-end me-5">
+                        <div class="nav-item dropdown col-lg-2 d-flex me-5">
                             <a class="nav-link fw-bolder regist_login text-nowrap" href="{{ route('login') }}">{{ __('ui.logIn') }}</a>
                         </div>
                         <div class="nav-item col-lg-2">

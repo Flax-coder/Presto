@@ -69,7 +69,7 @@ h1, h2, h3, h4, h5 {
 .nav-items {
     position: relative;
     left: 220px;
-    max-width: 80rem;
+    max-width: 60rem;
 }
 
 .nav-user {
@@ -78,7 +78,7 @@ h1, h2, h3, h4, h5 {
     position: relative;
     border: 0cm;
     top: -8px;
-    left: 40px;
+    left: 10px;
 }
 
 .nav-link-user {
