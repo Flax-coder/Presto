@@ -1,5 +1,6 @@
 @import 'bootstrap';
 /* @import './style.css'; */
+@import 'bootstrap-icons';
 
 :root {
     --main: rgb(0, 37, 158);
