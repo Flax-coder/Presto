@@ -29,5 +29,10 @@ return
         'motori' => 'Automotive',
         'labelBecomeRevisor' => 'Do you want to become a reviewer?',
         'byClick' => 'By clicking the button on the side, you’ll send a request to our admin',
-        'becameRevisor' => 'Become Reviewer'
+        'becameRevisor' => 'Become Reviewer',
+        'lastArticles' => 'Last publishes articles',
+        'details' => 'Learn more',
+        'allRightReserved' => 'All rights reserved',
+        'categoryArticle' => 'Articles of category',
+        'searchIn' => 'Search in',
     ];

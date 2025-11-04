@@ -13,7 +13,7 @@
                             @foreach ($article->images as $key => $image)
                                 <div class="carousel-item @if($loop->first) active @endif">
                                     <img 
-                                        src="{{ $image_>getUrl(300, 300) }}"
+                                        src="{{ $image->getUrl(300, 300) }}"
                                         class="d-block w-100 rounded shadow" 
                                         alt="Immagine {{ $key + 1 }} dell'articolo {{ $article->title }}">
                                 </div>
@@ -35,7 +35,7 @@
                 @endif
             </div>
             <div class="col-12 col-md-6 mb-3 tgext-center">
-                <h2 class="display-5"><span class="fw-bold">Titolo:</span>{{$article->title}}</h2>
+                <h2 class="display-5"><span class="fw-bold">Titolo: </span>{{$article->title}}</h2>
                 <div class="d-flex flex-column justify-content-center h-75">
                     <h4 class="fw-bold">Prezzo: {{ Number::currency($article->price, in: 'EUR', locale: 'it') }}</h4>
                     <h5>Descrizione:</h5>

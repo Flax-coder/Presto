@@ -28,5 +28,10 @@ return
         'motori' => 'Motori',
         'labelBecomeRevisor' => 'Vuoi diventare revisore?',
         'byClick' => 'Cliccando il bottone a lato farai richiesta al nostro admin',
-        'becameRevisor' => 'Diventa Revisore'
+        'becameRevisor' => 'Diventa Revisore',
+        'lastArticles' => 'Ultimi articoli pubblicati',
+        'details' => 'Scopri di più',
+        'allRightReserved' => 'Tutti i diritti riservati',
+        'categoryArticle' => 'Articoli della categoria',
+        'searchIn' => 'Cerca in',
     ];

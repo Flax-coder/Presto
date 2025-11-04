@@ -6,7 +6,7 @@
             </div>
             <div class="d-flex flex-column copyright">
                 <span class="cr mb-3 mb-md-0 ms-5 fw-bolder">© 2025 Hack-artisans</span>
-                <span class="cr ms-5 small">All rights reserved</span> 
+                <span class="cr ms-5 small">{{ __("ui.allRightReserved") }}</span> 
             </div>     
         </div>
 

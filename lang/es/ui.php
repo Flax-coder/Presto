@@ -28,5 +28,10 @@ return
         'motori' => 'Automoción',
         'labelBecomeRevisor' => '¿Quieres convertirte en revisor?',
         'byClick' => 'Al hacer clic en el botón de al lado, enviarás una solicitud a nuestro administrador',
-        'becameRevisor' => 'Conviértete en revisor'
+        'becameRevisor' => 'Conviértete en revisor',
+        'lastArticles' => 'Últimos artículos publicados',
+        'details' => 'Más información',
+        'allRightReserved' => 'Todos los derechos reservados',
+        'categoryArticle' => 'Artículos de la categoría',
+        'searchIn' => 'Buscar en',
     ];

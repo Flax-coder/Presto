@@ -5,7 +5,7 @@
     <div class="container-fluid">
         <div class="row justify-content-center align-items-center text-center ">
             <div class="col-12 mt-5">
-                <h2 class="display-1">Tutti gli articoli</h2>
+                <h2 class="display-1">{{ __('ui.allArticles') }}</h2>
             </div>
 
         </div>
@@ -16,7 +16,7 @@
                 </div>
             @empty
                 <div class="col-12">
-                    <h3 class="text-center">Non sono stati creati articoli</h3>
+                    <h3 class="text-center">{{ __('ui.noArticlesYet') }}</h3>
                 </div>
             @endforelse
         </div>
