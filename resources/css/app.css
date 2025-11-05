@@ -76,10 +76,7 @@ h1, h2, h3, h4, h5 {
 .nav-user {
     background-color: var(--main);
     height: 30px;
-    position: relative;
     border: 0cm;
-    top: -8px;
-    left: 10px;
 }
 
 .nav-link-user {
@@ -87,6 +84,10 @@ h1, h2, h3, h4, h5 {
     font-size: large;
     font-family: var(--pr2);
     text-decoration: none;
+    position: fixed;
+    border: 0cm;
+    top: 30px;
+    right: 30px;
 }
 
 .navbar-toggler {
