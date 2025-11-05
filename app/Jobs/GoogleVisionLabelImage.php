@@ -7,6 +7,7 @@ use Illuminate\Foundation\Queue\Queueable;
 use App\Models\Image;
 use Google\Cloud\Vision\V1\ImageAnnotatorClient;
 
+
 class GoogleVisionLabelImage implements ShouldQueue
 {
     use Queueable;
@@ -34,7 +35,7 @@ class GoogleVisionLabelImage implements ShouldQueue
 
         $imageAnnotator = new ImageAnnotatorClient();
         $response = $imageAnnotator->labelDetection($image);
-        $labels->$response->getLabelAnnotations();
+        $labels = $response->getLabelAnnotations();
 
         if ($labels) {
             $result = [];

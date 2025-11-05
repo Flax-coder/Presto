@@ -2,17 +2,22 @@
 
 namespace App\Jobs;
 
-use Illuminate\Contracts\Queue\ShouldQueue;
-use Illuminate\Foundation\Queue\Queueable;
-use Spatie\Image\Enums\Fit;
 use App\Models\Image;
-use Spatie\Image\Image as SpatieImage;
-use Google\Cloud\Vision\V1\ImageAnnotatorClient;
+use Spatie\Image\Enums\Fit;
+use Illuminate\Bus\Queueable;
 use Spatie\Image\Enums\AlignPosition;
+use Illuminate\Queue\SerializesModels;
+use Spatie\Image\Image as SpatieImage;
+use Illuminate\Queue\InteractsWithQueue;
+use Illuminate\Contracts\Queue\ShouldQueue;
+use Illuminate\Foundation\Bus\Dispatchable;
+use Google\Cloud\Vision\V1\ImageAnnotatorClient;
+
+
 
 class RemoveFaces implements ShouldQueue
 {
-    use Queueable, Dispachable, InteractsWithQueue, SerializesModels;
+    use Dispatchable, InteractsWithQueue, Queueable, SerializesModels;
 
     private $article_image_id;
     /**
@@ -20,7 +25,7 @@ class RemoveFaces implements ShouldQueue
      */
     public function __construct($article_image_id)
     {
-        $this->article_image_id = article_image_id;
+        $this->article_image_id = $article_image_id;
     }
 
     /**
@@ -55,7 +60,7 @@ class RemoveFaces implements ShouldQueue
             $image = SpatieImage::load($srcPath);
 
             $image->watermark(
-                base_path('resources/img/smile.png'),
+                base_path('public/images/Smile.svg'),
                 AlignPosition::TopLeft,
                 paddingX: $bounds[0][0],
                 paddingY: $bounds[0][1],

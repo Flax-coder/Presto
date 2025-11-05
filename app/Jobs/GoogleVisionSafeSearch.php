@@ -33,7 +33,7 @@ class GoogleVisionSafeSearch implements ShouldQueue
         putenv('GOOGLE_APPLICATION_CREDENTIALS=' . base_path('google_credential.json'));
 
         $imageAnnotator = new ImageAnnotatorClient();
-        $response = $imageAnnotator->safeSearchAnnotation($image);
+        $response = $imageAnnotator->safeSearchDetection($image);
         $imageAnnotator->close();
         $safe = $response->getSafeSearchAnnotation();
         $adult = $safe->getAdult();
