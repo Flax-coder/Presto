@@ -1,4 +1,5 @@
 <div>
+    <br>
     <x-success/>
     <form class="bg-body-tertiary shadow rounded p-5 my-5" wire:submit="save">
         {{-- inserimento titolo --}}
@@ -67,9 +68,14 @@
             @enderror
         </div>
         <div class="d-flex justify-content-center">
-            <button type="submit" class="btn btn-create fw-bolder">
+            <button type="submit" class="btn btn-create fw-bolder" id="tornaSu">
                 Crea
             </button>
+            <script>
+            document.getElementById('tornaSu').addEventListener('click', function() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+            </script>
         </div>
     </form>
 </div>

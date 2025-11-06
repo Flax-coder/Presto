@@ -45,8 +45,8 @@ h1, h2, h3, h4, h5 {
     max-width: 250px;
     max-height: 250px;
     border-radius: 100%;
-    position: absolute;
-    top: -70px;
+    position: relative;
+    
 
 }
 
@@ -67,27 +67,21 @@ h1, h2, h3, h4, h5 {
     max-width: 90rem !important;
 } */
 
-.nav-items {
+/* .nav-items {
     position: relative;
     left: 220px;
     max-width: 60rem;
-}
+} */
 
-.nav-user {
+/* .nav-user {
     background-color: var(--main);
     height: 30px;
     border: 0cm;
-}
+} */
 
 .nav-link-user {
-    color: var(--acc);
-    font-size: large;
-    font-family: var(--pr2);
-    text-decoration: none;
-    position: fixed;
-    border: 0cm;
-    top: 30px;
-    right: 30px;
+    color: var(--acc)!important;
+    
 }
 
 .navbar-toggler {
@@ -162,7 +156,7 @@ h1, h2, h3, h4, h5 {
 }
 
 .footer-btn {
-    width: 250px;
+    width: 300px;
     height: 45px;
     font-size: large;
     display: flex;
@@ -275,4 +269,29 @@ h1, h2, h3, h4, h5 {
     background-size: cover;
     height: 120px;
     width: 120px;
+}
+
+.lavora_con_noi{
+    font-size: 20px;
+
+}
+
+.contact{
+    width: 800px;
+    min-height: 500px;
+    border: solid 2px var(--main);
+    border-radius: 40px;
+    background-color: bisque;
+    
+}
+
+.contact-i{
+    font-size: 50px;
+    
+}
+
+.linea{
+    width: 300px;
+    height: 0;
+    border: 1px solid var(--main);
 }

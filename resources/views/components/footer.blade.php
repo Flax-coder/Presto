@@ -5,7 +5,7 @@
                 <img src="{{ asset('images/Logo.png') }}" class="logo-footer" alt="logo-footer">
             </div>
             <div class="d-flex flex-column copyright">
-                <span class="cr mb-3 mb-md-0 ms-5 fw-bolder">© 2025 Hack-artisans</span>
+                <span class="cr mb-3 mb-md-0 ms-5 fw-bolder">© 2025 Hack-Artisans</span>
                 <span class="cr ms-5 small">{{ __("ui.allRightReserved") }}</span> 
             </div>     
         </div>
@@ -15,9 +15,9 @@
 
             </div>
         @else
-            <div class="request d-flex justify-content-around w-50">
-            <p class="fw-bolder">{{ __('ui.labelBecomeRevisor') }}<br>{{ __('ui.byClick') }}--></p>
-            <a href="{{ route('become.revisor') }}" class="btn btn-success footer-btn fw-bolder">{{ __('ui.becameRevisor') }}</a>
+            <div class="request d-flex justify-content-center align-items-center w-50">
+            {{-- <p class="fw-bolder lavora_con_noi m-2">{{ __('ui.labelBecomeRevisor') }}--></p> --}}
+            <a href="{{ route('become.revisor') }}" class="btn btn-success footer-btn fw-bolder">>> {{ __('ui.becameRevisor') }} <<</a>
             </div>
         @endif
          

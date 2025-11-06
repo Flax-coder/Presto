@@ -4,6 +4,7 @@ use App\Http\Controllers\ArticleController;
 use App\Http\Controllers\PageController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\RevisorController;
+use App\Http\Controllers\ContactController;
 
 Route::get('/', [PageController::class, 'homepage'])->name('homepage');
 
@@ -23,3 +24,5 @@ Route::get('/make/revisor/{user}', [RevisorController::class, 'makeRevisor'])->n
 Route::get('/search/article', [PageController::class, 'searchArticles'])->name('article.search');
 
 Route::post('/lingua/{lang}', [PageController::class , 'setLanguage'])->name('setLocale');
+
+Route::get('/contact/index' , [ContactController::class , 'contacts'])->name('contacts');
