@@ -1,10 +1,10 @@
 <x-layout>
     <section>
         <div class="container d-flex justify-content-center">
-            <div class="contact text-center">
-                <h1 class="my-5">Contatti</h1>
+            <div class="contact text-center my-5">
+                <h1 class="my-5">{{ __('ui.contacts') }}</h1>
                 
-                <p class="my-4 fw-bolder" style="color: var(--main)">Se hai bisogno di ulteriori informazioni o di assistenza, puoi contattarci qui sotto:</p>
+                <p class="my-4 fw-bolder mx-2" style="color: var(--main)">{{ __('ui.moreInfo') }}</p>
                 
                 <div class="d-flex justify-content-around align-items-center flex-column">
                     <div class="d-flex">
@@ -37,17 +37,12 @@
                             <a href="https://x.com/"><i class="bi bi-twitter-x contact-i"></i></a>
                             <p>x-presto</p>
                         </div>
-                        <div class="m-4 mx-5">
+                        <div class="m-4 mx-5 mb-5">
                             <a href="https://www.tiktok.com/"><i class="bi bi-tiktok contact-i"></i></a>
                             <p>prestoK</p>
                         </div>
-                    </div>
-                    
-               </div>
-                
-            </div>
-            <div>
-
+                    </div>                   
+               </div>                
             </div>
         </div>
     </section>

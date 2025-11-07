@@ -9,7 +9,7 @@
             </div>
 
         </div>
-        <div class="row justify-content-center align-items-center text-center py-5">
+        <div class="row justify-content-center align-items-stretch text-center py-5">
             @forelse ($articles as $article)                  
                 <div class="col-12 col-md-3">
                     <x-card :article="$article" />
