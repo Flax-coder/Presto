@@ -42,4 +42,5 @@ return
         'backToHomepage' => 'Volver a la página de inicio',
         'date' => 'Fecha',
         'actions' => 'Comportamiento',
+        'author' => 'Autor',
     ];

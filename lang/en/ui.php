@@ -42,5 +42,6 @@ return
         'noArticletoCheck' => 'No articles to check',
         'backToHomepage' => 'Back to Homepage',
         'date' => 'Date',
-        'actions' => 'Actions', 
+        'actions' => 'Actions',
+        'author' => 'Author',
     ];

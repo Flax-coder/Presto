@@ -50,7 +50,7 @@
         <div class="mb-3">
             <label for="price" class="form-label">Categoria:</label>
             <select name="" id="category" wire:model.blur="category" class="form-control @error('category') is-invalid @enderror">
-                <option label disabled>Seleziona una categoria</option>
+                <option>Seleziona una categoria</option>
                 @foreach ($categories as $category)
                     <option value="{{ $category->id }}">{{ $category->name }}</option>
                 @endforeach
