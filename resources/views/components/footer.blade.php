@@ -18,7 +18,7 @@
 
                     </div>
                     @else
-                        <div class="request d-flex position-relative w-50">
+                        <div class="request d-flex position-relative ">
                         {{-- <p class="fw-bolder lavora_con_noi m-2">{{ __('ui.labelBecomeRevisor') }}--></p> --}}
                         <a href="{{ route('become.revisor') }}" class="btn btn-success footer-btn fw-bolder my-auto mx-auto">>> {{ __('ui.becameRevisor') }} <<</a>
                         </div>

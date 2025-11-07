@@ -6,7 +6,9 @@
     </div>
     
     <div class="container mt-4">
-      <x-message/>
+      
+      <div class="d-flex justify-content-center"><x-message/></div>
+
         <div class="row mt-5">
             <div class="col-12 mt-4">
                 <h1 class="h1-home">{{ __('ui.welcome_to') }} Presto.it</h1>
