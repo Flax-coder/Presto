@@ -34,7 +34,12 @@ return
         'searchIn' => 'Cerca in',
         'moreInfo' => 'Se hai bisogno di ulteriori informazioni o di assistenza, puoi contattarci qui sotto:',
         'title' => 'Titolo',
+        'category' => 'Categoria',
         'price' => 'Prezzo',
         'description' => 'Descrizione',
         'articleDetail' => 'Dettaglio articolo',
+        'noArticletoCheck' => 'Nessun articolo da controllare',
+        'backToHomepage' => 'Torna alla pagina iniziale',
+        'date' => 'Data',
+        'actions' => 'Azioni',
     ];

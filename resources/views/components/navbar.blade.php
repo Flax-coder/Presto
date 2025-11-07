@@ -1,5 +1,5 @@
 <div>
-    <nav class="navbar navbar-expand-lg w-100 fixed-top">
+    <nav class="navbar navbar-expand-lg navbar-dark w-100 fixed-top">
         <div class="container-fluid p-0 me-5">
             @php
         $current = session('locale', app()->getLocale());
@@ -34,7 +34,15 @@
         </a>
             
                                
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <button 
+            class="navbar-toggler" 
+            type="button" 
+            data-bs-toggle="collapse" 
+            data-bs-target="#navbarNav" 
+            aria-controls="navbarNav" 
+            aria-expanded="false" 
+            aria-label="Toggle navigation"
+            >
             <span class="navbar-toggler-icon"></span>
         </button>
 

@@ -8,7 +8,7 @@
         <div class="row justify-content-center py-5">
             <div class='col-12 col-md-6 mb-3'>
                 @if ($article->images->count() > 0)
-                    <div class="carousel slide" id="CarouselExample">
+                    <div class="carousel slide" id="carousel-{{ $article->id }}">
                         <div class="carousel-inner">
                             @foreach ($article->images as $key => $image)
                                 <div class="carousel-item @if($loop->first) active @endif">
@@ -20,11 +20,11 @@
                             @endforeach
                         </div>
                         @if ($article->images->count() > 1)
-                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carousel-{{ $article->id }}" data-bs-slide="prev">
                                 <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                                 <span class="visually-hidden">Previous</span>
                             </button>
-                            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                            <button class="carousel-control-next" type="button" data-bs-target="#carousel-{{ $article->id }}" data-bs-slide="next">
                                 <span class="carousel-control-next-icon" aria-hidden="true"></span>
                                 <span class="visually-hidden">Next</span>
                             </button>

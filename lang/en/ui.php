@@ -35,7 +35,12 @@ return
         'searchIn' => 'Search in',
         'moreInfo' => 'If you need further information or assistance, you can contact us below:',
         'title' => 'Title',
+        'category' => 'Category',
         'price' => 'Price',
         'description' => 'Description',
         'articleDetail' => 'Detail of the ad',
+        'noArticletoCheck' => 'No articles to check',
+        'backToHomepage' => 'Back to Homepage',
+        'date' => 'Date',
+        'actions' => 'Actions', 
     ];

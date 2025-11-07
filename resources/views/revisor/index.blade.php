@@ -9,7 +9,7 @@
         </div>
         {{-- Messaggio di rifiuto o accettazione dell'articolo --}}
         @if (session()->has('message'))
-        <div class="row justify-content-center">
+        <div class="row justify-content-center mt-2">
             <div class="col-5 alert alert-success text-center shadow rounded">
                 {{ session ('message') }}
             </div>
@@ -120,8 +120,8 @@
         @else
         <div class="row justify-content-center align-items-center text-center">
             <div class="col-12">
-                <h1 class="fst-italic display-4">Nessun articolo da revisionare</h1>
-                <a class="mt-5 btn btn-success" href="{{route('homepage')}}">Torna all'homepage</a>
+                <h1 class="fst-italic display-4 mt-4">{{__('ui.noArticletoCheck')}}</h1>
+                <a class="mt-5 btn btn-success" href="{{route('homepage')}}">{{__('ui.backToHomepage')}}</a>
             </div>
         </div>            
         @endif
@@ -129,11 +129,11 @@
         <table class="table table-bordered mt-5">
                 <thead>
                     <tr>
-                        <th>Titolo</th>
-                        <th>Categoria</th>
-                        <th>Creazione</th>
+                        <th>{{__('ui.title')}}</th>
+                        <th>{{__('ui.category')}}</th>
+                        <th>{{__('ui.date')}}</th>
                         <th>Status</th>
-                        <th>Azioni</th>
+                        <th>{{__('ui.actions')}}</th>
                     </tr>
                 </thead>
                 <tbody>
