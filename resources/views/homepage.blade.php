@@ -1,8 +1,10 @@
 <x-layout>
     <x-error-message/>
-
+      
      <div class="container">
-        <x-search/>
+    
+      <x-search/>
+      
     </div>
     
     <div class="container mt-4">

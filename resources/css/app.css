@@ -250,8 +250,8 @@ h1, h2, h3, h4, h5 {
 }
 
 .logo-register{
-    width: 80%; /* Fa sì che l'immagine occupi il 100% della larghezza del suo contenitore */
-    height: 350px; /* Mantiene le proporzioni dell'immagine */
+    width: 80%; 
+    height: 350px; 
     display: flex;
 }
 
@@ -288,3 +288,4 @@ h1, h2, h3, h4, h5 {
     height: 0;
     border: 1px solid var(--main);
 }
+
