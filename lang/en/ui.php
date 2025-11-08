@@ -44,4 +44,6 @@ return
         'date' => 'Date',
         'actions' => 'Actions',
         'author' => 'Author',
+        'What are you waiting for?' => 'What are you waiting for?',
+        'Click here to create your own article!' => 'Click here to create your own article!',
     ];

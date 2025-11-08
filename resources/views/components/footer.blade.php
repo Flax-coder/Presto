@@ -1,5 +1,10 @@
 <div>
-    <footer class="fixed-bottom footer w-100">
+    @auth
+    <footer class="footer w-100">
+        @else
+        <footer class="fixed-bottom footer w-100">
+    @endauth
+
         <div class="container-fluid py-2">
             <div class="row align-items-center mt-2">
 

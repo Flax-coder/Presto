@@ -43,4 +43,6 @@ return
         'date' => 'Data',
         'actions' => 'Azioni',
         'author' => 'Autore',
+        'What are you waiting for?' => 'Cosa aspetti?',
+        'Click here to create your own article!' => 'Clicca qui per creare il tuo articolo!',
     ];
