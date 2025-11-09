@@ -315,3 +315,27 @@ h1, h2, h3, h4, h5 {
     font-weight: 600;
     margin-top: 70px;
 }
+
+.create-homepage .buttons-mobile {
+  display: flex;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 15px;
+  
+}
+
+
+@media (max-width: 576px) {
+  .create-homepage .buttons-mobile {
+    flex-direction: column;
+    align-items: center;
+  }
+
+
+  .create-homepage .buttons-mobile .btn {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 5px;
+  }
+}
+

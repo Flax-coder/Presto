@@ -11,7 +11,7 @@
                 <a href="{{ route('article.create') }}" class="btn btn-login fw-bolder">{{ __('ui.articleCreate') }}</a>
                 @else
                 <h2 class="text-home">{{ __('ui.What are you waiting for?') }}<br>{{ __('ui.Click here to create your own article!') }}</h2>
-                <div>
+                <div class="buttons-mobile">
                     <a class="btn btn-login fw-bolder mt-5 me-2" href="{{ route('login') }}">{{ __('ui.logIn') }}</a>
                     <a class="btn btn-login fw-bolder mt-5 ms-2" href="{{ route('register') }}">{{ __('ui.register') }}</a>
                 </div>
