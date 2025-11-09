@@ -15,7 +15,7 @@ class RevisorController extends Controller
     public function index()
     {
         $article_to_check = Article::where('is_accepted', null)->first();
-        $articles = Article::paginate(8);
+        $articles = Article::orderBy('created_at','desc')->paginate(8);
         return view('revisor.index', [
             'article_to_check' => $article_to_check,
             'articles' => $articles,

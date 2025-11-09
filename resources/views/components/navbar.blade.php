@@ -10,7 +10,7 @@
             </a>
             
             <button 
-                class="navbar-toggler" 
+                class="navbar-toggler me-2" 
                 type="button" 
                 data-bs-toggle="collapse" 
                 data-bs-target="#navbarNav" 
@@ -21,9 +21,9 @@
                 <span class="navbar-toggler-icon"></span>
             </button>
 
-            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+            <div class="collapse navbar-collapse" id="navbarNav">
+                @auth
                 <div class="row d-flex flex-wrap justify-content-around align-items-center w-100 nav-items">
-                    @auth
                     <div class="nav-item text-center col-6 col-md-4 col-lg-2">
                         <a class="nav-link fw-bolder" href="{{route('article.index')}}">{{ __('ui.articles') }}</a>
                     </div>
@@ -86,32 +86,26 @@
                             <li><a class="dropdown-item"><x-_locale lang="es" /></a></li>
                         </ul>
                     </div>
-                    @else
-                    <div class="nav-user1 dropdown d-flex justify-content-end align-items-center gap-2 ms-5">
-                        <div class="nav-item dropdown col-6 col-md-4 col-lg-2 text-center">
-                            <a class="nav-link fw-bolder regist_login text-nowrap mx-5" href="{{ route('login') }}">{{ __('ui.logIn') }}</a>
-                        </div>
-                        <div class="nav-item  col-6 col-md-4 col-lg-2 text-center mx-5">
-                            <a class="nav-link fw-bolder regist_login" href="{{ route('register') }}">{{ __('ui.register') }}</a>
-                        </div>
-                        <div class="dropdown col-6 col-md-4 col-lg-1 d-flex justify-content-end p-0 me-5">
-                            <a 
-                                class="nav-link dropdown-toggle fw-bolder" href="#"
-                                role="button" 
-                                data-bs-toggle="dropdown"
-                                aria-expanded="false"
-                                >
-                                    {{ strtoupper($current) }}.
-                            </a>
-                            <ul class="dropdown-menu" style="min-width: 10px">                            
-                                <li><a class="dropdown-item"><x-_locale lang="en" /></a></li>
-                                <li><a class="dropdown-item"><x-_locale lang="it" /></a></li>
-                                <li><a class="dropdown-item"><x-_locale lang="es" /></a></li>
-                            </ul>
-                        </div>
-                    </div>
-                    @endauth                
                 </div>
+                @else
+                <div class="row nav-user1 dropdown w-100 ms-5 d-flex justify-content-end">
+                    <div class="dropdown col-6 col-md-4 col-lg-1 d-flex justify-content-end p-0 me-5">
+                        <a 
+                            class="nav-link dropdown-toggle fw-bolder" href="#"
+                            role="button" 
+                            data-bs-toggle="dropdown"
+                            aria-expanded="false"
+                            >
+                                {{ strtoupper($current) }}.
+                        </a>
+                        <ul class="dropdown-menu" style="min-width: 10px">                            
+                            <li><a class="dropdown-item"><x-_locale lang="en" /></a></li>
+                            <li><a class="dropdown-item"><x-_locale lang="it" /></a></li>
+                            <li><a class="dropdown-item"><x-_locale lang="es" /></a></li>
+                        </ul>
+                    </div>
+                </div>
+                @endauth                
             </div>
         </div>        
     </nav>

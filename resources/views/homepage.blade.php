@@ -1,15 +1,23 @@
 <x-layout>
-   
-    <img class="img-homepage" src="images/img-hero.png" alt="immagine homepage">
-     <h1 class="h1-home">{{ __('ui.welcome_to') }} Presto.it</h1>
-    <div class="my-3 text-center mt-4 create-homepage">
-        @auth
-            <span class="text-home">{{ __('ui.What are you waiting for?') }}<br>{{ __('ui.Click here to create your own article!') }}</span>
-            <a href="{{ route('article.create') }}" class="btn btn-login fw-bolder">{{ __('ui.articleCreate') }}</a>
-        @else
-          <span class="text-home">{{ __('ui.What are you waiting for?') }}<br>{{ __('ui.Click here to create your own article!') }}</span>
-          <a href="{{route('login')}}" class="btn btn-login fw-bolder">{{ __('ui.articleCreate') }}</a>
-        @endauth
+
+    <div class="div-homepage d-flex flex-column" style="background-image: url('{{ asset('images/img-hero.png') }}')">
+        <div class="d-flex justify-content-center">
+            <h1 class="h1-home">{{ __('ui.welcome_to') }} Presto.it</h1>
+        </div>
+        <div class="d-flex flex-column mx-5">
+            <div class="my-3 mt-4 create-homepage">
+                @auth
+                <h2 class="text-home">{{ __('ui.What are you waiting for?') }}<br>{{ __('ui.Click here to create your own article!') }}</h2>
+                <a href="{{ route('article.create') }}" class="btn btn-login fw-bolder">{{ __('ui.articleCreate') }}</a>
+                @else
+                <h2 class="text-home">{{ __('ui.What are you waiting for?') }}<br>{{ __('ui.Click here to create your own article!') }}</h2>
+                <div>
+                    <a class="btn btn-login fw-bolder mt-5 me-2" href="{{ route('login') }}">{{ __('ui.logIn') }}</a>
+                    <a class="btn btn-login fw-bolder mt-5 ms-2" href="{{ route('register') }}">{{ __('ui.register') }}</a>
+                </div>
+                @endauth
+            </div>
+        </div>        
     </div>
 
     <x-error-message/>

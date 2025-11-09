@@ -1,10 +1,7 @@
 <div>
-    @auth
-    <footer class="footer w-100">
-        @else
-        <footer class="fixed-bottom footer w-100">
-    @endauth
 
+    <footer class="fixed-bottom footer w-100">
+    
         <div class="container-fluid py-2">
             <div class="row align-items-center mt-2">
 
@@ -17,7 +14,7 @@
                     </div>     
                 </div>
 
-                <div class="col-12 col-md-4 d-flex justify-content-md-end justify-content-center gap-3">
+                <div class="col-12 col-md-4 d-flex justify-content-center gap-3">
                     @if (Auth::check() && Auth::user()->is_revisor)
                     <div class="request d-flex justify-content-around w-50">
 
