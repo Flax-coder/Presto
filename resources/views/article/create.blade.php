@@ -3,7 +3,7 @@
     <div class="container pt-5">
         <div class="row justify-content-center">
             <div class="col-12 text-center">
-                <h1>Pubblica qui il tuo articolo:</h1>
+                <h1>{{ __('ui.formHere') }}:</h1>
             </div>
         </div>
         <div class="row justify-content-center align-items-center mb-5">

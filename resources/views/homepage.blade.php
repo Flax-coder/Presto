@@ -7,13 +7,13 @@
         <div class="d-flex flex-column mx-5">
             <div class="my-3 mt-4 create-homepage">
                 @auth
-                <h2 class="text-home">{{ __('ui.What are you waiting for?') }}<br>{{ __('ui.Click here to create your own article!') }}</h2>
-                <a href="{{ route('article.create') }}" class="btn btn-login fw-bolder">{{ __('ui.articleCreate') }}</a>
+                <h2 class="text-home my-5">{{ __('ui.What are you waiting for?') }}<br>{{ __('ui.Click here to create your own article!') }}</h2>
+                <a href="{{ route('article.create') }}" class="btn btn-login fw-bolder my-5">{{ __('ui.articleCreate') }}</a>
                 @else
-                <h2 class="text-home">{{ __('ui.What are you waiting for?') }}<br>{{ __('ui.Click here to create your own article!') }}</h2>
-                <div class="buttons-mobile">
-                    <a class="btn btn-login fw-bolder mt-5 me-2" href="{{ route('login') }}">{{ __('ui.logIn') }}</a>
-                    <a class="btn btn-login fw-bolder mt-5 ms-2" href="{{ route('register') }}">{{ __('ui.register') }}</a>
+                <h2 class="text-home mt-5">{{ __('ui.What are you waiting for?') }}<br>{{ __('ui.Click here to create your own article!') }}</h2>
+                <div class="buttons-mobile mb-5">
+                    <a class="btn btn-login fw-bolder my-5 mx-2" href="{{ route('login') }}">{{ __('ui.logIn') }}</a>
+                    <a class="btn btn-login fw-bolder my-5 mx-2" href="{{ route('register') }}">{{ __('ui.register') }}</a>
                 </div>
                 @endauth
             </div>

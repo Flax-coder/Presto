@@ -13,7 +13,7 @@
     <link rel="icon" type="image/png" href="{{ asset('images/logo-s-1.png') }}">
   
 </head>
-<body>
+<body style="background-image: url('{{ asset('images/carrellini1.png') }}')">
 
     <x-navbar/>
     

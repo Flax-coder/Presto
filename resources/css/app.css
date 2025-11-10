@@ -15,6 +15,9 @@
 
 body {
     background-color: var(--acc);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 p {
@@ -120,7 +123,7 @@ h1, h2, h3, h4, h5 {
 
 .create-homepage {
     max-width: 30rem;
-    max-height: 25rem;
+    min-height: 25rem;
     background-color: RGB(207, 152, 83,0.654);
     z-index: 1;
     border-radius: 50px;
@@ -204,7 +207,6 @@ h1, h2, h3, h4, h5 {
     background-color: var(--btn);
     min-width: 180px;
     min-height: 50px;
-    margin-bottom: 70px;
 }
 
 .btn:hover {
@@ -313,7 +315,6 @@ h1, h2, h3, h4, h5 {
     color: RGB(242, 240, 235);
     font-family: var(--pr);
     font-weight: 600;
-    margin-top: 70px;
 }
 
 .create-homepage .buttons-mobile {

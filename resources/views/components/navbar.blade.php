@@ -23,7 +23,7 @@
 
             <div class="collapse navbar-collapse" id="navbarNav">
                 @auth
-                <div class="row d-flex flex-wrap justify-content-around align-items-center w-100 nav-items">
+                <div class="row d-flex flex-wrap justify-content-between align-items-center w-100 nav-items">
                     <div class="nav-item text-center col-6 col-md-4 col-lg-2">
                         <a class="nav-link fw-bolder" href="{{route('article.index')}}">{{ __('ui.articles') }}</a>
                     </div>
@@ -71,7 +71,7 @@
                             </li>
                         </ul>
                     </div>
-                    <div class="dropdown col-6 col-md-4 col-lg-1 d-flex justify-content-end p-0">
+                    <div class="dropdown col-6 col-md-4 col-lg-1 d-flex justify-content-center p-0">
                         <a 
                             class="nav-link dropdown-toggle fw-bolder" href="#"
                             role="button" 

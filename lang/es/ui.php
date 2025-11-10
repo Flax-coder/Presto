@@ -45,4 +45,6 @@ return
         'author' => 'Autor',
         'What are you waiting for?' => '¿A qué esperas?',
         'Click here to create your own article!' => '¡Haz clic aquí para crear tu propio artículo!',
+        'categorySelect' => 'Selecciona una categoría',
+        'formHere' => 'Publica tu artículo aquí',
     ];
