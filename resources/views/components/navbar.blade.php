@@ -1,8 +1,16 @@
 <div>
     <nav class="navbar navbar-expand-lg navbar-dark w-100 fixed-top">
         <div class="container-fluid p-0">
+
             @php
+
             $current = session('locale', app()->getLocale());
+            $flags = [
+                'en' => asset('images/unKingFlag.png'),
+                'it' => asset('images/italy.png'),
+                'es' => asset('images/spainFlag.png'),
+            ];
+
             @endphp
 
             <a href="{{ route('homepage') }}" class="navbar-brand mx-auto d-flex align-items-center justify-content-center">
@@ -46,12 +54,12 @@
 
                     <div class="nav-item p-0 col-6 col-md-4 col-lg-2 text-center dropdown">
                         <a 
-                            class="nav-link-user nav-link dropdown-toggle fw-bolder" href="#"
+                            class="nav-link-user nav-link dropdown-toggle fw-bolder d-flex align-items-center" href="#"
                             role="button" 
                             data-bs-toggle="dropdown"
                             aria-expanded="false">
                                 {{ __('ui.welcome') }}, {{ Auth::user()->name }}!
-                            </a>
+                        </a>
                         <ul class="dropdown-menu dropdown-menu-end">                            
                             <li>
                                 <a class="dropdown-item" href="{{ route('article.create') }}">{{ __('ui.articleCreate') }}</a>
@@ -71,19 +79,20 @@
                             </li>
                         </ul>
                     </div>
-                    <div class="dropdown col-6 col-md-4 col-lg-1 d-flex justify-content-center p-0">
+                    <div class="dropdown col-6 col-md-4 col-lg-1 d-flex justify-content-end p-0 me-5">
                         <a 
                             class="nav-link dropdown-toggle fw-bolder" href="#"
                             role="button" 
                             data-bs-toggle="dropdown"
                             aria-expanded="false"
                             >
-                                {{ strtoupper($current) }}.
+                            <img src="{{ $flags[$current] }}" alt="{{ $current }} flag" width="30" height="27">
+                            <span>{{ strtoupper($current) }}.</span>
                         </a>
                         <ul class="dropdown-menu" style="min-width: 10px">                            
-                            <li><a class="dropdown-item"><x-_locale lang="en" /></a></li>
-                            <li><a class="dropdown-item"><x-_locale lang="it" /></a></li>
-                            <li><a class="dropdown-item"><x-_locale lang="es" /></a></li>
+                            <li><a class="dropdown-item" href="{{ route('setLocale', 'en') }}"><x-_locale lang="en" /></a></li>
+                            <li><a class="dropdown-item" href="{{ route('setLocale', 'it') }}"><x-_locale lang="it" /></a></li>
+                            <li><a class="dropdown-item" href="{{ route('setLocale', 'es') }}"><x-_locale lang="es" /></a></li>
                         </ul>
                     </div>
                 </div>
@@ -96,12 +105,13 @@
                             data-bs-toggle="dropdown"
                             aria-expanded="false"
                             >
-                                {{ strtoupper($current) }}.
+                            <img src="{{ $flags[$current] }}" alt="{{ $current }} flag" width="30" height="27">
+                            <span>{{ strtoupper($current) }}.</span>
                         </a>
                         <ul class="dropdown-menu" style="min-width: 10px">                            
-                            <li><a class="dropdown-item"><x-_locale lang="en" /></a></li>
-                            <li><a class="dropdown-item"><x-_locale lang="it" /></a></li>
-                            <li><a class="dropdown-item"><x-_locale lang="es" /></a></li>
+                            <li><a class="dropdown-item" href="{{ route('setLocale', 'en') }}"><x-_locale lang="en" /></a></li>
+                            <li><a class="dropdown-item" href="{{ route('setLocale', 'it') }}"><x-_locale lang="it" /></a></li>
+                            <li><a class="dropdown-item" href="{{ route('setLocale', 'es') }}"><x-_locale lang="es" /></a></li>
                         </ul>
                     </div>
                 </div>
