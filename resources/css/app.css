@@ -14,10 +14,10 @@
 }
 
 body {
+    background-image: linear-gradient(rgba(142, 187, 227, 0.757)), url('/public/images/carrellini-piccoli.png');
+    background-size: 300px;
     background-color: var(--acc);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background-repeat: repeat;
 }
 
 p {

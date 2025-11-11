@@ -17,7 +17,7 @@
             @error('temporary_images.*')
               <p class="fst-italic text-danger">{{ $message }}</p>
             @enderror
-             @error('temporary_images')
+            @error('temporary_images')
               <p class="fst-italic text-danger">{{ $message }}</p>
             @enderror 
         </div>
